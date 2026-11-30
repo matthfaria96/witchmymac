@@ -10,7 +10,7 @@ window.WITCH_APPS = Object.freeze({
   viewtube:     Object.freeze({ repo: 'viewtube-mac',  tag: 'v2.1.0',        file: 'ViewTube-2.1.0.dmg',     published: true, app: 'ViewTube.app' }),
   garimpalo:    Object.freeze({ repo: 'garimpalo',     tag: 'v0.3.0',        file: 'Garimpalo_0.3.0_universal.dmg', published: true, app: 'Garimpalo.app' }),
   instamac:     Object.freeze({ repo: 'instamac',      tag: 'v1.0.0',        file: 'Instamac-1.0.0.dmg',     published: true, app: 'Instamac.app' }),
-  neorar:       Object.freeze({ repo: 'Neorar',        tag: 'v1.1.3',        file: 'Neorar-1.1.3.dmg',       published: true, app: 'Neorar.app' }),
+  neorar:       Object.freeze({ repo: 'Neorar',        tag: 'v1.2.0',        file: 'Neorar-1.2.0.dmg',       published: true, app: 'Neorar.app' }),
   hyperimage:   Object.freeze({ repo: 'hyperimage-converter', tag: 'v1.0.2', file: 'HyperImage-1.0.2.dmg', published: true, app: 'HyperImage Converter.app' }),
   hypervideo:   Object.freeze({ repo: 'hypervideo-converter', tag: 'v1.0.1', file: 'HyperVideo-1.0.1.dmg', published: true, app: 'HyperVideo Converter.app' }),
   bettercraft:  Object.freeze({ repo: 'bettercraft-launcher', tag: 'v0.6.6', file: 'BetterCraftLauncher-0.6.6.dmg', published: true, app: 'BetterCraft Launcher.app' }),
