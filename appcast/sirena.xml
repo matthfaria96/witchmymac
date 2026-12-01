@@ -6,6 +6,32 @@
     <description>Atualizações do Sirena</description>
     <language>pt-BR</language>
     <item>
+      <title>Sirena 0.9.2</title>
+      <pubDate>Tue, 01 Dec 2026 01:51:05 +0000</pubDate>
+      <sparkle:version>131</sparkle:version>
+      <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Sirena 0.9.2</h2>
+<h3>O histórico do clipboard não ocupa mais gigabytes</h3>
+<ul>
+  <li><b>Um teto de espaço:</b> além do limite de itens, o histórico agora respeita um limite de disco (500 MB por padrão, ajustável de 100 MB a 2 GB ou sem limite). O que passa do limite sai, mais antigo primeiro; itens fixados ficam.</li>
+  <li><b>Uma imagem, uma cópia:</b> quando o app de origem oferece a mesma imagem em PNG, TIFF, BMP e DIB, o Sirena guarda uma só representação. Copiar uma janela do Wine deixou de gravar dezenas de megabytes por cópia.</li>
+  <li><b>Espaço devolvido:</b> o banco é compactado na primeira abertura e passa a devolver as páginas apagadas sozinho. Numa instalação com 3 GB, o histórico caiu para cerca de 346 MB mantendo os 200 itens.</li>
+  <li><b>Histórico restaurado ao abrir:</b> o painel volta a mostrar as cópias anteriores. Antes, o limite só contava a sessão atual e o banco crescia sem parar.</li>
+  <li><b>Novo em Histórico:</b> o tamanho em disco e o botão Liberar Espaço.</li>
+</ul>
+<h3>Bateria de controles e dispositivos Bluetooth</h3>
+<ul>
+  <li><b>Controles que informam a bateria:</b> o Sirena agora lê o report 0x04 dos controles Xbox que o enviam e o elemento padrão Battery Strength dos demais gamepads, guardando o último nível lido.</li>
+  <li><b>Mais dispositivos BLE:</b> a leitura do Battery Service não depende mais de o aparelho anunciar o serviço 180F.</li>
+  <li><b>Controles com ícone próprio:</b> gamepads aparecem como controle, não como dispositivo genérico.</li>
+  <li><b>Limite do próprio aparelho:</b> o Xbox One S (modelo 1708) por Bluetooth não transmite a bateria ao macOS — o sistema também não a mostra — e nenhum app consegue exibi-la. Controles mais novos (Series X|S) e a maioria dos aparelhos BLE informam normalmente.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/sirena-v0.9.2/Sirena-0.9.2.dmg" length="36712756" type="application/octet-stream" sparkle:edSignature="MkSFMnkNsxgnthOwO5pBbyfoeSJMQ9ZYp6VmKcgX+sidHIH45GJDV7q/5hILoBhNTbDYOIIiUQ8pTK+EN408CQ=="/>
+    </item>
+    <item>
       <title>Sirena 0.9.1</title>
       <pubDate>Wed, 25 Nov 2026 19:22:48 +0000</pubDate>
       <sparkle:version>130</sparkle:version>
