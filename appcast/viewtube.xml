@@ -6,6 +6,21 @@
     <description>Atualizações do ViewTube</description>
     <language>pt-BR</language>
     <item>
+      <title>ViewTube 2.1.1</title>
+      <pubDate>Fri, 04 Dec 2026 17:40:03 +0000</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Trocar de conta funciona com canais de marca:</b> com dois canais na mesma conta do Google (ex.: o principal e um canal de marca), o app marcava sempre o principal como ativo e não deixava voltar para ele. Agora a conta marcada é a que está em uso de verdade, nos Ajustes e no menu da conta.</li>
+<li>Ao trocar de conta, o “Para você” do YouTube e do Music, as playlists e os canais do menu passam na hora para a conta nova (antes ficavam um tempo com os da anterior).</li>
+<li><b>Artistas</b> no Music mostra os artistas da sua biblioteca, não só os inscritos (a tela ficava vazia em contas sem inscrição em artista).</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/viewtube-v2.1.1/ViewTube-2.1.1.dmg" length="4887766" type="application/octet-stream" sparkle:edSignature="GjRbHqSZnoIzzD5yse+FGIOEyJbBiiSiHIjSzgpDxJC6bGy1mXH0Wk5x+e8TKL8r6WYHH6OsAJm4T3UqVyNWBw=="/>
+    </item>
+    <item>
       <title>ViewTube 2.1.0</title>
       <pubDate>Thu, 26 Nov 2026 05:15:03 +0000</pubDate>
       <sparkle:version>44</sparkle:version>
