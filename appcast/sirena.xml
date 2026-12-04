@@ -6,6 +6,29 @@
     <description>Atualizações do Sirena</description>
     <language>pt-BR</language>
     <item>
+      <title>Sirena 0.9.3</title>
+      <pubDate>Fri, 04 Dec 2026 17:58:43 +0000</pubDate>
+      <sparkle:version>132</sparkle:version>
+      <sparkle:shortVersionString>0.9.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Sirena 0.9.3</h2>
+<h3>Captura de Tela: seleção livre, como no Lightshot</h3>
+<ul>
+  <li><b>Novo padrão:</b> ao apertar o atalho, a tela toda escurece e nenhuma janela fica em destaque. Só a área que você arrasta fica clara, com o tamanho em cima, e as barras aparecem ao soltar.</li>
+  <li><b>Clique solto não perde a seleção:</b> um clique fora da área deixa tudo como estava; só um novo arraste troca a seleção. ⌘A continua pegando a tela inteira.</li>
+  <li><b>O modo anterior continua:</b> em Captura de Tela › Seleção, escolha entre <i>Seleção livre</i> e <i>Escolher janelas</i> (a janela sob o ponteiro fica clara e um clique a seleciona). Cada opção mostra uma pequena animação do que faz.</li>
+</ul>
+<h3>Capturar Texto guarda o histórico</h3>
+<ul>
+  <li><b>Histórico que fica:</b> as capturas de texto continuam lá depois que o Sirena reinicia (só o texto, guardado na pasta do Sirena).</li>
+  <li><b>Limite escolhido por você:</b> 25, 50, 100 ou 200 capturas, na aba Geral; as mais antigas saem sozinhas.</li>
+  <li><b>Limpeza:</b> lixeira em cada captura e Limpar Histórico, com confirmação.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/sirena-v0.9.3/Sirena-0.9.3.dmg" length="32872559" type="application/octet-stream" sparkle:edSignature="2M47ot08c4ilVgNVOy/InN+qAlRVqQY2kdDV3GmPYfdr+cXDGX0/Z4E++zl923P5pPB75ciTIMNTS4OpvsMJAw=="/>
+    </item>
+    <item>
       <title>Sirena 0.9.2</title>
       <pubDate>Tue, 01 Dec 2026 01:51:05 +0000</pubDate>
       <sparkle:version>131</sparkle:version>
