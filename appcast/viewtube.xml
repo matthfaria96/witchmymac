@@ -6,6 +6,21 @@
     <description>Atualizações do ViewTube</description>
     <language>pt-BR</language>
     <item>
+      <title>ViewTube 2.2.1</title>
+      <pubDate>Mon, 07 Dec 2026 06:22:05 +0000</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Transições mais suaves:</b> telas, abas, listas e letras aparecem esmaecendo no lugar do esqueleto, em vez de trocar de uma vez.</li>
+<li><b>Vídeo sem tela preta:</b> a miniatura fica até a imagem chegar.</li>
+<li>A capa e o título mudam com suavidade a cada faixa.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/viewtube-v2.2.1/ViewTube-2.2.1.dmg" length="9574274" type="application/octet-stream" sparkle:edSignature="Ws7bzyhoNIMWo9XAWDGQUmXdFMNbej88nQp6q/BHi+SOVd9aO3/Nkmfm++lTwMZkiPh6gxAOM1cy7eFpEvBDCw=="/>
+    </item>
+    <item>
       <title>ViewTube 2.2.0</title>
       <pubDate>Mon, 07 Dec 2026 04:39:40 +0000</pubDate>
       <sparkle:version>46</sparkle:version>
