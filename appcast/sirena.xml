@@ -6,6 +6,41 @@
     <description>Atualizações do Sirena</description>
     <language>pt-BR</language>
     <item>
+      <title>Sirena 0.10.0</title>
+      <pubDate>Mon, 07 Dec 2026 05:06:31 +0000</pubDate>
+      <sparkle:version>133</sparkle:version>
+      <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Sirena 0.10.0</h2>
+<h3>Mais leve</h3>
+<ul>
+  <li>A tela Início usava 66% de um núcleo do processador quando estava na frente; agora usa 0,3%, com menos memória.</li>
+  <li>Cerca de 3.400 linhas de código sem uso removidas.</li>
+</ul>
+<h3>Telas redesenhadas</h3>
+<ul>
+  <li>Todas as páginas têm o mesmo topo: voltar, ícone, nome e, à direita, o botão e a chave da página.</li>
+  <li>Pomodoro refeito do zero; Não desligar tela liga com um clique no tempo desejado.</li>
+  <li>Capturar Texto, Desenho Livre, Espiar câmera, Desligar monitor, Mixer, Prateleira, Ícones Ocultos e Ilha Dinâmica mais simples.</li>
+  <li>Janela e Dock: o Alternador de janelas e as Prévias do Dock ganharam abas próprias.</li>
+  <li>Barra lateral com grupos que dobram; Geral e Sobre são telas próprias.</li>
+</ul>
+<h3>Menu da barra com abas</h3>
+<ul>
+  <li>Mixer de som, Redes, Monitoramento e Monitores direto no menu; escolha e ordene as abas no Início.</li>
+  <li>Redes: conexão, endereços e teste de velocidade.</li>
+  <li>Clique direito num app nos ícones do menu abre o app ou usa o ícone oculto dele.</li>
+</ul>
+<h3>Correções</h3>
+<ul>
+  <li>Só um Sirena roda por vez.</li>
+  <li>A miniatura de imagens largas não cobre mais o texto no Histórico.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/sirena-v0.10.0/Sirena-0.10.0.dmg" length="33986361" type="application/octet-stream" sparkle:edSignature="ou6/bxLH9XbUMQN/6fNyKtmI4eILnzMPXWeNO6IRJZ/ksUECUIkFYCJV3KNGm/1wfOZoqRNkQRDLErQ3+WR0Cg=="/>
+    </item>
+    <item>
       <title>Sirena 0.9.3</title>
       <pubDate>Fri, 04 Dec 2026 17:58:43 +0000</pubDate>
       <sparkle:version>132</sparkle:version>
