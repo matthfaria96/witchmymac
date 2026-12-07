@@ -6,6 +6,22 @@
     <description>Atualizações do MacDash</description>
     <language>pt-BR</language>
     <item>
+      <title>MacDash 1.7.0</title>
+      <pubDate>Mon, 07 Dec 2026 13:19:21 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Tudo neste Mac: nova visão dentro do Cuidado inteligente que mostra o disco inteiro por grupo (macOS, seus arquivos, aplicativos, temporários e Lixeira, desenvolvedor e dados deixados por apps), explica o que é cada item e move para a Lixeira o que for seguro.</li>
+<li>O Assistente enxerga fora da pasta pessoal: mede as pastas temporárias do sistema, /Users/Shared, /opt e /Library e leva direto para Tudo neste Mac.</li>
+<li>Correção de layout: em telas com texto longo, o conteúdo não escorrega mais para baixo da barra da janela.</li>
+<li>Avisos de permissão e o item do menu Serviços agora também em árabe, espanhol, japonês, polonês, português e chinês tradicional.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/macdash-v1.7.0/MacDash-1.7.0.dmg" length="16532527" type="application/octet-stream" sparkle:edSignature="8Bt1fKVLNXYE4iXcJqHvXt7Cpy89C7HXab/kv1CubsQ2FBCbk6eoAk/ZMM3ygYZA2VXGf1yb4uKS4WHGMtLLCQ=="/>
+    </item>
+    <item>
       <title>MacDash 1.6.0</title>
       <pubDate>Thu, 19 Nov 2026 22:41:44 +0000</pubDate>
       <sparkle:version>13</sparkle:version>

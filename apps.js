@@ -4,7 +4,7 @@
 // "published: false" mostra o botão como "Em breve" até o repositório e o release estarem públicos.
 // "app" é o nome do .app dentro do .dmg: o site monta com ele o comando que libera o app no Terminal.
 window.WITCH_APPS = Object.freeze({
-  macdash:      Object.freeze({ repo: 'MacDash',       tag: 'macdash-1.6.0', file: 'MacDash-1.6.0.dmg',      published: true, app: 'MacDash.app' }),
+  macdash:      Object.freeze({ repo: 'MacDash',       tag: 'macdash-1.7.0', file: 'MacDash-1.7.0.dmg',      published: true, app: 'MacDash.app' }),
   espelho:      Object.freeze({ repo: 'espelho',       tag: 'v1.4.0',        file: 'Espelho-1.4.0.dmg',      published: true, app: 'Espelho.app' }),
   winapps:      Object.freeze({ repo: 'winapps',       tag: 'v2.0.0',        file: 'WinApps-2.0.0.dmg',      published: true, app: 'WinApps.app' }),
   viewtube:     Object.freeze({ repo: 'viewtube-mac',  tag: 'v2.2.1',        file: 'ViewTube-2.2.1.dmg',     published: true, app: 'ViewTube.app' }),
