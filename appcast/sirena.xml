@@ -6,6 +6,23 @@
     <description>Atualizações do Sirena</description>
     <language>pt-BR</language>
     <item>
+      <title>Sirena 0.10.1</title>
+      <pubDate>Mon, 07 Dec 2026 06:20:12 +0000</pubDate>
+      <sparkle:version>134</sparkle:version>
+      <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Sirena 0.10.1</h2>
+<h3>Início de cara nova</h3>
+<ul>
+  <li>O banner foi redesenhado: a personagem aparece inteira e sai por cima da moldura, sobre um fundo mais profundo que deixa o texto fácil de ler.</li>
+  <li>Saudação pelo horário, com o seu nome.</li>
+  <li>Botão <b>Abrir o menu</b>, que abre o menu do Sirena na barra.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/sirena-v0.10.1/Sirena-0.10.1.dmg" length="34006066" type="application/octet-stream" sparkle:edSignature="dMaA/VBkFVtRaQU+xQZc8p7iXfn+DPyXJRLapUiVJch0TrfqdGnVk7311ltHIhQhhxadklQNU5tkdox8A68LAw=="/>
+    </item>
+    <item>
       <title>Sirena 0.10.0</title>
       <pubDate>Mon, 07 Dec 2026 05:06:31 +0000</pubDate>
       <sparkle:version>133</sparkle:version>
