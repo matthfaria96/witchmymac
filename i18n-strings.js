@@ -107,6 +107,15 @@ window.WITCH_STRINGS = Object.freeze({
     'One scan that covers system junk, caches, Trash bins and Mail files.',
     'Un análisis que reúne basura del sistema, cachés, papeleras y archivos de Mail.',
     'Одна проверка охватывает системный мусор, кэши, Корзины и файлы Почты.'],
+  'Essencial em um clique (lixo do sistema, caches, Lixeira e Mail) ou Completa, com arquivos grandes, restos de apps e dados de desenvolvedor.': [
+    'Essential in one click (system junk, caches, Trash and Mail) or Complete, which adds large files, app leftovers and developer data.',
+    'Esencial en un clic (basura del sistema, cachés, Papelera y Mail) o Completo, con archivos grandes, restos de apps y datos de desarrollador.',
+    'Базовая проверка в один клик (системный мусор, кэши, Корзина и Почта) или Полная: с большими файлами, остатками программ и данными разработчика.'],
+  'Tudo neste Mac': ['Everything on this Mac', 'Todo en este Mac', 'Всё на этом Mac'],
+  'O disco inteiro por grupo: o que é cada coisa e o que dá para remover com segurança.': [
+    'The whole disk by group: what each thing is and what is safe to remove.',
+    'El disco entero por grupo: qué es cada cosa y qué se puede eliminar con seguridad.',
+    'Весь диск по группам: что есть что и что можно безопасно удалить.'],
   'Limpeza avançada': ['Advanced cleanup', 'Limpieza avanzada', 'Расширенная очистка'],
   'Arquivos grandes, restos de apps, máquinas virtuais e caches do Xcode, Homebrew, Node e Docker.': [
     'Large files, app leftovers, virtual machines and Xcode, Homebrew, Node and Docker caches.',
