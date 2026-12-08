@@ -6,6 +6,25 @@
     <description>Atualizações do Wineup Player</description>
     <language>pt-BR</language>
     <item>
+      <title>Wineup Player 1.2.0</title>
+      <pubDate>Tue, 08 Dec 2026 02:14:45 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Metadados: o desfazer fica registrado antes de qualquer arquivo mudar, mesmo que o app feche no meio. Desfazer não apaga mais uma letra editada depois.</li>
+<li>Busca: Tocar e ⌘↩ tocam a música certa.</li>
+<li>Equalizador: desligar não muda mais o volume.</li>
+<li>Músicas abertas do Finder ou de uma lista M3U aparecem certo em Álbuns e Artistas.</li>
+<li>Correções ao importar skins e ao exportar ou importar o perfil.</li>
+<li>Menos releituras das pastas e telas mais leves.</li>
+<li>O Wineup agora também existe para Windows.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/wineup-v1.2.0/WineupPlayer-1.2.0.dmg" length="31152680" type="application/octet-stream" sparkle:edSignature="3iekqQpmDpgX3d1oUPb1F8FcjKjEpFxfyo+xKOiS57gN6HbsbJzy9u5xTx1GKtG+OSYf3ih5n5loCg503NNrCg=="/>
+    </item>
+    <item>
       <title>Wineup Player 1.1.1</title>
       <pubDate>Sun, 25 Oct 2026 06:23:31 +0000</pubDate>
       <sparkle:version>4</sparkle:version>

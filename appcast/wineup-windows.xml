@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Wineup Player para Windows</title>
+    <link>https://witchmymac.com/appcast/wineup-windows.xml</link>
+    <language>pt-BR</language>
+    <item>
+      <title>Wineup Player 1.2.0</title>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/wineup-v1.2.0/WineupPlayer-Setup-1.2.0-x64.exe" length="28512086" type="application/octet-stream" sparkle:edSignature="g/fj0pVqSVQC3ayclyFAX7rSjSn/mHaeYZ7qniSzWCuMebijP6KvdBjxbvg6rbhhyyoWG2tlUE3GB4ZcYpIwBQ=="/>
+    </item>
+  </channel>
+</rss>
