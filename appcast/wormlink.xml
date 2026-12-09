@@ -6,6 +6,26 @@
     <description>Atualizações do WormLink</description>
     <language>pt-BR</language>
     <item>
+      <title>Wormlink 0.2.4</title>
+      <pubDate>Wed, 09 Dec 2026 06:11:55 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Arrastar arquivos do Finder para um servidor agora funciona em todas as visualizações, com animação e uma pergunta antes de copiar (Copiar ou Cancelar).</li>
+<li>Nunca apaga a lista de servidores se o arquivo dela não puder ser lido: o app avisa e não grava por cima.</li>
+<li>Se a pasta de destino não puder ser listada, a cópia para em vez de sobrescrever arquivos sem perguntar.</li>
+<li>FTP: permissões especiais (setuid, setgid, sticky) não se perdem mais, e nomes que começam com espaço aparecem certos.</li>
+<li>Servidores com endereço IPv6 conectam por SFTP e FTP.</li>
+<li>Menu, barra de ferramentas e menu de contexto agora fazem a mesma coisa em cada comando.</li>
+<li>Erros que antes ficavam escondidos agora aparecem (salvar senha, restaurar versão no S3 e outros).</li>
+<li>Mais rápido em pastas grandes.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/wormlink-v0.2.4/Wormlink-0.2.4.dmg" length="42102289" type="application/octet-stream" sparkle:edSignature="Xke9f1rPl0lcC29mMV+RouwD7IwdSpbOLXc/bdV6jhsafEiFypuqRgnEqeRRfCvCmXUhjyf6UNguzHQsVPiUAg=="/>
+    </item>
+    <item>
       <title>Wormlink 0.2.3</title>
       <pubDate>Wed, 09 Dec 2026 04:28:46 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
