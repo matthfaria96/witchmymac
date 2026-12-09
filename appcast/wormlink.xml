@@ -6,6 +6,20 @@
     <description>Atualizações do WormLink</description>
     <language>pt-BR</language>
     <item>
+      <title>Wormlink 0.2.3</title>
+      <pubDate>Wed, 09 Dec 2026 04:28:46 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Corrige o app não abrir (erro ao carregar o componente de atualizações).</li>
+<li>Conexão rápida: o caminho remoto agora acompanha o endereço digitado. Antes, um pedaço do endereço podia virar uma pasta que não existe, e a conexão falhava.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/wormlink-v0.2.3/Wormlink-0.2.3.dmg" length="41076082" type="application/octet-stream" sparkle:edSignature="KVD1QPyAhG2QvO9oM/ZRey4P5IoUtUXEHV3mpyiquy3HULnOyyx/6+0HOcM8wNSY/sZbL1k5VkPPBPXbrp9RAQ=="/>
+    </item>
+    <item>
       <title>Wormlink 0.2.2</title>
       <pubDate>Sat, 31 Oct 2026 14:14:58 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
