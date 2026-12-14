@@ -23,11 +23,12 @@ app_key() {
     santo) echo "santovideoplayer" ;;
     als) echo "animelocalizationstudio" ;;
     excalibur) echo "excaliburforms" ;;
+    animehero|anime-hero) echo "animeherodeluxe" ;;
     *) case " $APPS " in *" $1 "*) echo "$1" ;; *) return 1 ;; esac ;;
   esac
 }
 
-APPS="sirena macdash neorar rubbishnotes bunnygrid wormlink bettercraft santovideoplayer viewtube hypervideo hyperimage wineup animelocalizationstudio espelho excaliburforms winapps aitracker instamac veocode manhwafy garimpalo kaveelsbook"
+APPS="sirena macdash neorar rubbishnotes bunnygrid wormlink bettercraft santovideoplayer viewtube hypervideo hyperimage wineup animelocalizationstudio espelho excaliburforms winapps aitracker instamac veocode manhwafy garimpalo kaveelsbook animeherodeluxe"
 
 say() { printf '\033[1;35m==>\033[0m %s\n' "$*"; }
 fail() { printf '\033[1;31mError:\033[0m %s\n' "$*" >&2; exit 1; }
