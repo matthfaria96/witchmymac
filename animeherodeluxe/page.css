@@ -142,3 +142,11 @@ figure{margin:0}
 .ahd-platforms .btn{align-self:flex-start}
 @media (max-width:800px){.ahd-platforms{grid-template-columns:minmax(0,1fr)}}
 .ahd-platforms .btn-primary{background:linear-gradient(120deg,#f59e0b,#f43f5e);color:#1a1206;box-shadow:0 10px 34px -10px #f59e0bcc}
+/* celular: quatro telas em pé lado a lado */
+.ahd-phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;max-width:980px;margin:0 auto}
+.ahd-phones figure{margin:0;text-align:center}
+.ahd-phones .shot{border-radius:34px;overflow:hidden;box-shadow:0 18px 50px #0007}
+.ahd-phones img{display:block;width:100%;height:auto}
+.ahd-phones figcaption{margin-top:12px;font-size:14px;opacity:.75}
+.wu-kicker .ahd-soon{margin-left:8px;opacity:1}
+@media (max-width:760px){.ahd-phones{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
