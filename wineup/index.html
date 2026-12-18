@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="../effects.css?v=202611061900">
 <link rel="stylesheet" href="../gatekeeper.css?v=202611071600">
 <link rel="stylesheet" href="../app-page.css?v=202610250700">
-<link rel="stylesheet" href="page.css?v=202610271200">
+<link rel="stylesheet" href="page.css?v=202612182030">
 </head>
 <body class="app-page" data-app="wineup">
 <div class="bg" aria-hidden="true"><div class="stars"></div><div class="glow glow-a"></div><div class="glow glow-b"></div></div>
@@ -61,15 +61,15 @@
     <p class="lead">A sua coleção de músicas com alma de player clássico e acabamento de Mac moderno: visor de 7 segmentos, equalizador de 10 bandas, letras sincronizadas, skins para a janela inteira e um gerenciador de metadados que conserta tudo com prévia e desfazer.</p>
     <div class="app-cta">
       <a class="btn btn-primary" data-download="wineup" href="#">Instalar Wineup</a>
-      <a class="btn btn-ghost" data-win="wineup" href="https://github.com/matthfaria96/witchmymac-release/releases/download/wineup-v1.2.0/WineupPlayer-Setup-1.2.0-x64.exe">Baixar para Windows</a>
+      <a class="btn btn-ghost" data-win="wineup" href="https://github.com/matthfaria96/witchmymac-release/releases/download/wineup-v1.3.0/WineupPlayer-Setup-1.3.0-x64.exe">Baixar para Windows</a>
       <a class="btn btn-link" data-source="wineup" href="#">Código fonte</a>
     </div>
     <p class="req"><span data-version="wineup" data-no-i18n></span> macOS 14 Sonoma ou mais novo (Apple Silicon e Intel) · Windows 10 e 11 (64 bits) · Gratuito</p>
 
     <div class="wu-stage">
-      <figure class="wu-main"><button class="shot" type="button"><img src="../assets/shots/wineup/glass-full.jpg?v=202610261500" alt="Wineup Player no visual Glass, layout Completo: lista de músicas, player com visor LCD, equalizador, capa e letra sincronizada" width="1380" height="916"></button></figure>
-      <figure class="wu-float wu-float-compact"><button class="shot" type="button"><img src="../assets/shots/wineup/glass-compact.jpg?v=202610261500" alt="Wineup Player no layout Compacto, em uma coluna" width="470" height="980"></button></figure>
-      <figure class="wu-float wu-float-tray"><button class="shot" type="button"><img src="../assets/shots/wineup/tray.jpg?v=202610261500" alt="Player do Wineup na barra de menus, com capa, controles e a fila" width="340" height="590"></button></figure>
+      <figure class="wu-main"><button class="shot" type="button"><img src="../assets/shots/wineup/glass-full.jpg?v=202612182030" alt="Wineup Player no visual Glass, layout Completo: lista de músicas, player com visor LCD, equalizador, capa e letra sincronizada" width="1240" height="916"></button></figure>
+      <figure class="wu-float wu-float-compact"><button class="shot" type="button"><img src="../assets/shots/wineup/glass-compact.jpg?v=202612182030" alt="Wineup Player no layout Compacto, em uma coluna" width="340" height="743"></button></figure>
+      <figure class="wu-float wu-float-tray"><button class="shot" type="button"><img src="../assets/shots/wineup/tray.jpg?v=202612182030" alt="Player do Wineup na barra de menus, com capa, controles e a fila" width="340" height="590"></button></figure>
     </div>
 
     <div class="wu-stats">
@@ -78,6 +78,101 @@
       <div><b>17</b><span>idiomas na interface</span></div>
       <div><b>0</b><span>anúncios ou rastreamento</span></div>
     </div>
+  </section>
+
+  <!-- TOUR (o mesmo que o app mostra na primeira vez; vídeos gerados por WINEUP_TOUR_EXPORT) -->
+  <section class="section container wu-chapter" id="tour">
+    <div class="section-head">
+      <h2>Conheça o Wineup em um minuto.</h2>
+      <p>É o mesmo tour que o app mostra na primeira vez que você abre. Passe pelos passos aqui mesmo.</p>
+    </div>
+    <div class="wu-tour" role="group" aria-label="Tour do Wineup">
+      <div class="wu-tour-stage"><video muted loop playsinline preload="none" width="880" height="720" aria-hidden="true" tabindex="-1"></video></div>
+      <div class="wu-tour-side">
+        <div class="wu-tour-pages" aria-live="polite">
+        <div class="wu-tour-page" data-step="welcome">
+          <p class="wu-kicker">Boas-vindas</p>
+          <h3>Este é o Wineup Player</h3>
+          <p>Um player para a sua biblioteca de música, com a alma dos players clássicos e um visual de agora. Em um minuto você conhece o que ele tem de melhor.</p>
+          <ul class="wu-list">
+            <li>FLAC, MP3, Ogg, Opus, APE, WAV e outros formatos</li>
+            <li>Equalizador, letras, capa e playlist</li>
+            <li>Tudo fica no seu computador, sem conta</li>
+          </ul>
+        </div>
+        <div class="wu-tour-page" data-step="panels" hidden>
+          <p class="wu-kicker">Painéis</p>
+          <h3>Arrume do seu jeito</h3>
+          <p>Player, equalizador, lista, capa e letra são painéis. Segure os pontinhos no título de um deles, arraste até outro e os dois trocam de lugar.</p>
+          <ul class="wu-list">
+            <li>Solte em cima de outro painel para trocar</li>
+            <li>Botão direito no título: mover sem arrastar</li>
+            <li>Cada layout guarda o seu arranjo</li>
+          </ul>
+        </div>
+        <div class="wu-tour-page" data-step="layouts" hidden>
+          <p class="wu-kicker">Layouts</p>
+          <h3>Três jeitos de ver a janela</h3>
+          <p>Compacto mostra o essencial numa coluna estreita. Padrão junta lista, player, equalizador e capa. Completo traz tudo isso e a letra ao lado.</p>
+        </div>
+        <div class="wu-tour-page" data-step="themes" hidden>
+          <p class="wu-kicker">Temas</p>
+          <h3>Mude a cara do player</h3>
+          <p>Glass é o visual padrão, com vidro e transparência. Também há Sem skin, escuro ou claro, e skins personalizados com cores, molduras e arte de fundo.</p>
+          <ul class="wu-list">
+            <li>Crie e edite skins no editor embutido</li>
+            <li>Importe skins de outras pessoas</li>
+          </ul>
+        </div>
+        <div class="wu-tour-page" data-step="frame" hidden>
+          <p class="wu-kicker">Quadro da capa</p>
+          <h3>A capa ganha vida</h3>
+          <p>O quadro grande mostra a capa da música, visualizações que dançam com o som, passeios pelo mundo, animações ou os seus próprios vídeos.</p>
+          <ul class="wu-list">
+            <li>O botão no canto do quadro abre a galeria</li>
+            <li>As setas ‹ › trocam a cena sem abrir nada</li>
+            <li>Passeios vêm do YouTube, só se você permitir</li>
+          </ul>
+        </div>
+        <div class="wu-tour-page" data-step="metadata" hidden>
+          <p class="wu-kicker">Metadados</p>
+          <h3>Sua biblioteca em ordem</h3>
+          <p>A janela Metadados corrige título, artista, álbum e ano, procura a capa e a letra, e mostra tudo antes de gravar. Mudou de ideia? Dá para desfazer.</p>
+          <ul class="wu-list">
+            <li>Dados da música, capa e letra (.lrc)</li>
+            <li>Prévia antes de mudar qualquer arquivo</li>
+            <li>Histórico com desfazer</li>
+          </ul>
+        </div>
+        <div class="wu-tour-page" data-step="menuBar" hidden>
+          <p class="wu-kicker">Barra de menus</p>
+          <h3>Feche a janela, a música continua</h3>
+          <p>Com ⌥⌘M, o Wineup vira um player pequeno ao lado do relógio, com capa, controles e a fila.</p>
+          <ul class="wu-list">
+            <li>Um clique no ícone abre o player pequeno</li>
+            <li>As teclas de mídia do teclado funcionam</li>
+            <li>Pare o mouse num botão para saber o que ele faz</li>
+          </ul>
+        </div>
+        <div class="wu-tour-page" data-step="done" hidden>
+          <p class="wu-kicker">Tudo pronto</p>
+          <h3>Bom som!</h3>
+          <p>Você pode ver este tour de novo quando quiser, no menu do Wineup, em Conhecer o Wineup.</p>
+          <ul class="wu-list">
+            <li>Espaço toca e pausa</li>
+            <li>⌘F busca na biblioteca inteira</li>
+            <li>⌘O abre músicas e pastas</li>
+          </ul>
+        </div>
+        </div>
+        <div class="wu-tour-nav">
+          <div class="wu-tour-dots"><button type="button" aria-label="Boas-vindas" aria-current="step"></button><button type="button" aria-label="Painéis"></button><button type="button" aria-label="Layouts"></button><button type="button" aria-label="Temas"></button><button type="button" aria-label="Quadro da capa"></button><button type="button" aria-label="Metadados"></button><button type="button" aria-label="Barra de menus"></button><button type="button" aria-label="Tudo pronto"></button></div>
+          <button type="button" class="btn btn-ghost btn-sm" data-tour="back" disabled>Voltar</button>
+          <button type="button" class="btn btn-primary btn-sm" data-tour="next">Continuar</button>
+        </div>
+      </div>
+    </div>
+    <p class="wu-cap">No Windows, o tour traz os atalhos do Windows. Para rever no app: menu do Wineup, Conhecer o Wineup.</p>
   </section>
 
   <!-- VISUAL -->
@@ -93,9 +188,9 @@
         <button type="button" role="tab" id="t-dark" aria-controls="p-dark">Sem skin escuro</button>
         <button type="button" role="tab" id="t-light" aria-controls="p-light">Sem skin claro</button>
       </div>
-      <div class="wu-panel" role="tabpanel" id="p-glass" aria-labelledby="t-glass"><figure><button class="shot" type="button"><img src="../assets/shots/wineup/glass-full-neon.jpg?v=202610261500" alt="Visual Glass com a janela transparente" loading="lazy" width="1380" height="916"></button><figcaption class="wu-cap">Glass: painéis de vidro e janela transparente, que deixa ver o que está atrás dela.</figcaption></figure></div>
-      <div class="wu-panel" role="tabpanel" id="p-dark" aria-labelledby="t-dark" hidden><figure><button class="shot" type="button"><img src="../assets/shots/wineup/dark-full.jpg?v=202610261500" alt="Visual Sem skin escuro" loading="lazy" width="1380" height="916"></button><figcaption class="wu-cap">Sem skin escuro: o visual simples de sempre, sóbrio e sem distrações.</figcaption></figure></div>
-      <div class="wu-panel" role="tabpanel" id="p-light" aria-labelledby="t-light" hidden><figure><button class="shot" type="button"><img src="../assets/shots/wineup/light-full.jpg?v=202610261500" alt="Visual Sem skin claro" loading="lazy" width="1380" height="916"></button><figcaption class="wu-cap">Sem skin claro: o mesmo visual em claro, com o visor e o medidor em tons escuros.</figcaption></figure></div>
+      <div class="wu-panel" role="tabpanel" id="p-glass" aria-labelledby="t-glass"><figure><button class="shot" type="button"><img src="../assets/shots/wineup/glass-full-neon.jpg?v=202612182030" alt="Visual Glass com a janela transparente" loading="lazy" width="1240" height="916"></button><figcaption class="wu-cap">Glass: painéis de vidro e janela transparente, que deixa ver o que está atrás dela.</figcaption></figure></div>
+      <div class="wu-panel" role="tabpanel" id="p-dark" aria-labelledby="t-dark" hidden><figure><button class="shot" type="button"><img src="../assets/shots/wineup/dark-full.jpg?v=202612182030" alt="Visual Sem skin escuro" loading="lazy" width="1240" height="916"></button><figcaption class="wu-cap">Sem skin escuro: o visual simples de sempre, sóbrio e sem distrações.</figcaption></figure></div>
+      <div class="wu-panel" role="tabpanel" id="p-light" aria-labelledby="t-light" hidden><figure><button class="shot" type="button"><img src="../assets/shots/wineup/light-full.jpg?v=202612182030" alt="Visual Sem skin claro" loading="lazy" width="1240" height="916"></button><figcaption class="wu-cap">Sem skin claro: o mesmo visual em claro, com o visor e o medidor em tons escuros.</figcaption></figure></div>
     </div>
   </section>
 
@@ -104,7 +199,7 @@
     <div class="section-head">
       <p class="wu-kicker">Layouts</p>
       <h2>Do tamanho da sua tela.</h2>
-      <p>Três arranjos de painéis, trocados com ⌘1, ⌘2 e ⌘3. Arraste um painel pelo título para mudá-lo de lugar.</p>
+      <p>Três arranjos de painéis, trocados com ⌘1, ⌘2 e ⌘3. Para mudar um painel de lugar, arraste os pontinhos no título dele até outro painel.</p>
     </div>
     <div class="wu-tabset" data-default="2">
       <div class="wu-tabs" role="tablist" aria-label="Layouts">
@@ -112,13 +207,13 @@
         <button type="button" role="tab" id="t-std" aria-controls="p-std">Padrão</button>
         <button type="button" role="tab" id="t-compact" aria-controls="p-compact">Compacto</button>
       </div>
-      <div class="wu-panel" role="tabpanel" id="p-full" aria-labelledby="t-full"><figure><button class="shot" type="button"><img src="../assets/shots/wineup/visual-aurora.jpg?v=202610261500" alt="Layout Completo com a letra sincronizada ao lado e a Aurora no quadro da capa" loading="lazy" width="1380" height="916"></button><figcaption class="wu-cap">Completo: lista, player, FX, capa e a letra inteira ao lado.</figcaption></figure></div>
-      <div class="wu-panel" role="tabpanel" id="p-std" aria-labelledby="t-std" hidden><figure style="max-width:820px;margin:0 auto"><button class="shot" type="button"><img src="../assets/shots/wineup/glass-standard.jpg?v=202610261500" alt="Layout Padrão: lista à esquerda; player, equalizador e capa à direita" loading="lazy" width="1000" height="916"></button><figcaption class="wu-cap">Padrão: lista à esquerda; player, equalizador e capa à direita.</figcaption></figure></div>
+      <div class="wu-panel" role="tabpanel" id="p-full" aria-labelledby="t-full"><figure><button class="shot" type="button"><img src="../assets/shots/wineup/visual-aurora.jpg?v=202612182030" alt="Layout Completo com a letra sincronizada ao lado e a Aurora no quadro da capa" loading="lazy" width="1240" height="916"></button><figcaption class="wu-cap">Completo: lista, player, FX, capa e a letra inteira ao lado.</figcaption></figure></div>
+      <div class="wu-panel" role="tabpanel" id="p-std" aria-labelledby="t-std" hidden><figure style="max-width:820px;margin:0 auto"><button class="shot" type="button"><img src="../assets/shots/wineup/glass-standard.jpg?v=202612182030" alt="Layout Padrão: lista à esquerda; player, equalizador e capa à direita" loading="lazy" width="1100" height="916"></button><figcaption class="wu-cap">Padrão: lista à esquerda; player, equalizador e capa à direita.</figcaption></figure></div>
       <div class="wu-panel" role="tabpanel" id="p-compact" aria-labelledby="t-compact" hidden>
         <div class="wu-narrow-row">
-          <figure><button class="shot" type="button"><img src="../assets/shots/wineup/glass-compact.jpg?v=202610261500" alt="Compacto no visual Glass" loading="lazy" width="470" height="980"></button><figcaption>Glass</figcaption></figure>
-          <figure><button class="shot" type="button"><img src="../assets/shots/wineup/light-compact.jpg?v=202610261500" alt="Compacto no Sem skin claro" loading="lazy" width="470" height="980"></button><figcaption>Sem skin claro</figcaption></figure>
-          <figure><button class="shot" type="button"><img src="../assets/shots/wineup/skin-retro-compact.jpg?v=202610261500" alt="Compacto com a skin Retro" loading="lazy" width="470" height="980"></button><figcaption>Skin Retro</figcaption></figure>
+          <figure><button class="shot" type="button"><img src="../assets/shots/wineup/glass-compact.jpg?v=202612182030" alt="Compacto no visual Glass" loading="lazy" width="340" height="743"></button><figcaption>Glass</figcaption></figure>
+          <figure><button class="shot" type="button"><img src="../assets/shots/wineup/light-compact.jpg?v=202612182030" alt="Compacto no Sem skin claro" loading="lazy" width="340" height="743"></button><figcaption>Sem skin claro</figcaption></figure>
+          <figure><button class="shot" type="button"><img src="../assets/shots/wineup/skin-retro-compact.jpg?v=202612182030" alt="Compacto com a skin Retro" loading="lazy" width="340" height="773"></button><figcaption>Skin Retro</figcaption></figure>
         </div>
         <p class="wu-cap">Compacto: player, FX e lista numa coluna. No topo, a busca vira um ícone que se abre na barra inteira.</p>
       </div>
@@ -141,8 +236,8 @@
         </ul>
       </div>
       <div class="wu-media wu-pair">
-        <figure><button class="shot" type="button"><img src="../assets/shots/wineup/crop-player.jpg?v=202610261500" alt="Player e equalizador no visual Glass" loading="lazy" width="390" height="446"></button><figcaption>Glass</figcaption></figure>
-        <figure><button class="shot" type="button"><img src="../assets/shots/wineup/crop-skin-player.jpg?v=202610261500" alt="Player e equalizador com a skin Musical" loading="lazy" width="390" height="446"></button><figcaption>Skin Musical</figcaption></figure>
+        <figure><button class="shot" type="button"><img src="../assets/shots/wineup/crop-player.jpg?v=202612182030" alt="Player e equalizador no visual Glass" loading="lazy" width="390" height="446"></button><figcaption>Glass</figcaption></figure>
+        <figure><button class="shot" type="button"><img src="../assets/shots/wineup/crop-skin-player.jpg?v=202612182030" alt="Player e equalizador com a skin Musical" loading="lazy" width="390" height="474"></button><figcaption>Skin Musical</figcaption></figure>
       </div>
     </div>
   </section>
@@ -160,7 +255,7 @@
           <li><b>Busca online opcional</b>, só com a sua permissão, que pode salvar o .lrc ao lado da música.</li>
         </ul>
       </div>
-      <div class="wu-media"><figure style="max-width:430px;margin:0 auto"><button class="shot" type="button"><img src="../assets/shots/wineup/crop-lyrics.jpg?v=202610261500" alt="Painel de letra com a linha atual destacada" loading="lazy" width="430" height="600"></button></figure></div>
+      <div class="wu-media"><figure style="max-width:430px;margin:0 auto"><button class="shot" type="button"><img src="../assets/shots/wineup/crop-lyrics.jpg?v=202612182030" alt="Painel de letra com a linha atual destacada" loading="lazy" width="370" height="600"></button></figure></div>
     </div>
   </section>
 
@@ -173,32 +268,32 @@
     </div>
     <div class="wu-skins">
       <article class="wu-skin" style="--s:#c98a3a">
-        <button class="shot" type="button"><img src="../assets/shots/wineup/skin-radio-retro.jpg?v=202610261500" alt="Wineup Player com a skin Musical" loading="lazy" width="1000" height="916"></button>
+        <button class="shot" type="button"><img src="../assets/shots/wineup/skin-radio-retro.jpg?v=202612182030" alt="Wineup Player com a skin Musical" loading="lazy" width="880" height="916"></button>
         <h3>Musical</h3>
         <p>Som de carro dos anos 80: painel de nogueira, alumínio escovado e teclas com aro cromado.</p>
       </article>
       <article class="wu-skin" style="--s:#8a7fb0">
-        <button class="shot" type="button"><img src="../assets/shots/wineup/skin-classico.jpg?v=202610261500" alt="Wineup Player com a skin Retro" loading="lazy" width="1000" height="916"></button>
+        <button class="shot" type="button"><img src="../assets/shots/wineup/skin-classico.jpg?v=202612182030" alt="Wineup Player com a skin Retro" loading="lazy" width="880" height="916"></button>
         <h3>Retro</h3>
         <p>O player clássico de 1998: metal cinza-arroxeado em bisel e tiras douradas estriadas.</p>
       </article>
       <article class="wu-skin" style="--s:#4caf50">
-        <button class="shot" type="button"><img src="../assets/shots/wineup/skin-pixelart-16bit.jpg?v=202610261500" alt="Wineup Player com a skin PixelArt 16bit" loading="lazy" width="1000" height="916"></button>
+        <button class="shot" type="button"><img src="../assets/shots/wineup/skin-pixelart-16bit.jpg?v=202612182030" alt="Wineup Player com a skin PixelArt 16bit" loading="lazy" width="880" height="916"></button>
         <h3>PixelArt 16bit</h3>
         <p>Aventura em pixel art de 16 bits: masmorra de tijolos verdes e botões dourados.</p>
       </article>
       <article class="wu-skin" style="--s:#7cdc3c">
-        <button class="shot" type="button"><img src="../assets/shots/wineup/skin-scifi.jpg?v=202610261500" alt="Wineup Player com a skin Sci-Fi" loading="lazy" width="1000" height="916"></button>
+        <button class="shot" type="button"><img src="../assets/shots/wineup/skin-scifi.jpg?v=202612182030" alt="Wineup Player com a skin Sci-Fi" loading="lazy" width="880" height="916"></button>
         <h3>Sci-Fi</h3>
         <p>Tecnologia alienígena em preto, verde e metal, com carcaça militar e grade.</p>
       </article>
       <article class="wu-skin" style="--s:#ff3fa4">
-        <button class="shot" type="button"><img src="../assets/shots/wineup/skin-neon-gotico.jpg?v=202610261500" alt="Wineup Player com a skin Neon Gótico" loading="lazy" width="1000" height="916"></button>
+        <button class="shot" type="button"><img src="../assets/shots/wineup/skin-neon-gotico.jpg?v=202612182030" alt="Wineup Player com a skin Neon Gótico" loading="lazy" width="880" height="916"></button>
         <h3>Neon Gótico</h3>
         <p>Preto e rosa choque, scanlines e pixels, com uma garota chibi de fones.</p>
       </article>
       <article class="wu-skin" style="--s:#9b5cff">
-        <button class="shot" type="button"><img src="../assets/shots/wineup/skin-emoboy.jpg?v=202610261500" alt="Wineup Player com a skin Emoboy" loading="lazy" width="1000" height="916"></button>
+        <button class="shot" type="button"><img src="../assets/shots/wineup/skin-emoboy.jpg?v=202612182030" alt="Wineup Player com a skin Emoboy" loading="lazy" width="880" height="916"></button>
         <h3>Emoboy</h3>
         <p>Gótico e cyberpunk: metal preto corroído em violeta, parafusos e telas em grade.</p>
       </article>
@@ -213,7 +308,7 @@
           <li><b>Desfazer e refazer</b> enquanto edita.</li>
         </ul>
       </div>
-      <div class="wu-media"><figure><button class="shot" type="button"><img src="../assets/shots/wineup/skins-editor.jpg?v=202610261500" alt="Janela de Skins com a lista de skins oficiais e o editor" loading="lazy" width="900" height="748"></button></figure></div>
+      <div class="wu-media"><figure><button class="shot" type="button"><img src="../assets/shots/wineup/skins-editor.jpg?v=202612182030" alt="Janela de Skins com a lista de skins oficiais e o editor" loading="lazy" width="900" height="748"></button></figure></div>
     </div>
   </section>
 
@@ -232,11 +327,11 @@
         <button type="button" role="tab" id="t-genres" aria-controls="p-genres">Estilos</button>
         <button type="button" role="tab" id="t-playlists" aria-controls="p-playlists">Playlists e cores</button>
       </div>
-      <div class="wu-panel" role="tabpanel" id="p-albums" aria-labelledby="t-albums"><figure style="max-width:820px;margin:0 auto"><button class="shot" type="button"><img src="../assets/shots/wineup/view-albums-grid.jpg?v=202610261500" alt="Álbuns em grade de capas, com o álbum virtual Singles" loading="lazy" width="1000" height="916"></button><figcaption class="wu-cap">Álbuns em grade. Faixas soltas viram o álbum virtual "Singles", sem regravar nenhuma tag.</figcaption></figure></div>
-      <div class="wu-panel" role="tabpanel" id="p-songs" aria-labelledby="t-songs" hidden><figure style="max-width:820px;margin:0 auto"><button class="shot" type="button"><img src="../assets/shots/wineup/view-songs-detailed.jpg?v=202610261500" alt="Todas as músicas na lista detalhada, com capa, artista e álbum" loading="lazy" width="1000" height="916"></button><figcaption class="wu-cap">Lista detalhada: capa, artista e álbum em cada linha. A busca (⌘F) acha tudo e ignora acentos.</figcaption></figure></div>
-      <div class="wu-panel" role="tabpanel" id="p-artists" aria-labelledby="t-artists" hidden><figure style="max-width:820px;margin:0 auto"><button class="shot" type="button"><img src="../assets/shots/wineup/view-artists-grid.jpg?v=202610261500" alt="Artistas em grade" loading="lazy" width="1000" height="916"></button><figcaption class="wu-cap">Artistas, cada um com a sua página: lançamentos, Reproduzir tudo e Embaralhar.</figcaption></figure></div>
-      <div class="wu-panel" role="tabpanel" id="p-genres" aria-labelledby="t-genres" hidden><figure style="max-width:820px;margin:0 auto"><button class="shot" type="button"><img src="../assets/shots/wineup/view-genres-grid.jpg?v=202610261500" alt="Estilos musicais em grade" loading="lazy" width="1000" height="916"></button><figcaption class="wu-cap">Estilos, com "Sem categoria" para o que não tem gênero.</figcaption></figure></div>
-      <div class="wu-panel" role="tabpanel" id="p-playlists" aria-labelledby="t-playlists" hidden><figure style="max-width:820px;margin:0 auto"><button class="shot" type="button"><img src="../assets/shots/wineup/view-playlists.jpg?v=202610261500" alt="Playlists e playlists automáticas por tag de cor" loading="lazy" width="1000" height="916"></button><figcaption class="wu-cap">Playlists suas, importação e exportação de M3U e playlists automáticas para cada tag de cor.</figcaption></figure></div>
+      <div class="wu-panel" role="tabpanel" id="p-albums" aria-labelledby="t-albums"><figure style="max-width:820px;margin:0 auto"><button class="shot" type="button"><img src="../assets/shots/wineup/view-albums-grid.jpg?v=202612182030" alt="Álbuns em grade de capas, com o álbum virtual Singles" loading="lazy" width="1000" height="916"></button><figcaption class="wu-cap">Álbuns em grade. Faixas soltas viram o álbum virtual "Singles", sem regravar nenhuma tag.</figcaption></figure></div>
+      <div class="wu-panel" role="tabpanel" id="p-songs" aria-labelledby="t-songs" hidden><figure style="max-width:820px;margin:0 auto"><button class="shot" type="button"><img src="../assets/shots/wineup/view-songs-detailed.jpg?v=202612182030" alt="Todas as músicas na lista detalhada, com capa, artista e álbum" loading="lazy" width="1000" height="916"></button><figcaption class="wu-cap">Lista detalhada: capa, artista e álbum em cada linha. A busca (⌘F) acha tudo e ignora acentos.</figcaption></figure></div>
+      <div class="wu-panel" role="tabpanel" id="p-artists" aria-labelledby="t-artists" hidden><figure style="max-width:820px;margin:0 auto"><button class="shot" type="button"><img src="../assets/shots/wineup/view-artists-grid.jpg?v=202612182030" alt="Artistas em grade" loading="lazy" width="1000" height="916"></button><figcaption class="wu-cap">Artistas, cada um com a sua página: lançamentos, Reproduzir tudo e Embaralhar.</figcaption></figure></div>
+      <div class="wu-panel" role="tabpanel" id="p-genres" aria-labelledby="t-genres" hidden><figure style="max-width:820px;margin:0 auto"><button class="shot" type="button"><img src="../assets/shots/wineup/view-genres-grid.jpg?v=202612182030" alt="Estilos musicais em grade" loading="lazy" width="1000" height="916"></button><figcaption class="wu-cap">Estilos, com "Sem categoria" para o que não tem gênero.</figcaption></figure></div>
+      <div class="wu-panel" role="tabpanel" id="p-playlists" aria-labelledby="t-playlists" hidden><figure style="max-width:820px;margin:0 auto"><button class="shot" type="button"><img src="../assets/shots/wineup/view-playlists.jpg?v=202612182030" alt="Playlists e playlists automáticas por tag de cor" loading="lazy" width="1000" height="916"></button><figcaption class="wu-cap">Playlists suas, importação e exportação de M3U e playlists automáticas para cada tag de cor.</figcaption></figure></div>
     </div>
   </section>
 
@@ -244,15 +339,15 @@
   <section class="section container wu-chapter">
     <div class="section-head">
       <p class="wu-kicker">Quadro da capa</p>
-      <h2>Capa, arte ou uma cena viva.</h2>
-      <p>O quadro mostra a capa da música, a arte do skin ou uma cena animada desenhada pelo próprio app. Também dá para apontar uma pasta com os seus vídeos e criar categorias.</p>
+      <h2>Capa, visualizações ou uma volta pelo mundo.</h2>
+      <p>Oito visualizações no estilo do MilkDrop dançam com a música. Passeios de carro, de bike ou a pé por cidades do mundo ocupam o quadro inteiro, sem som, direto do YouTube e só com a sua permissão. Há ainda cenas animadas, a arte do skin e os seus próprios vídeos, tudo numa galeria só.</p>
     </div>
     <div class="wu-tiles">
-      <figure class="wu-tile"><button class="shot" type="button"><img src="../assets/shots/wineup/tile-cover.jpg?v=202610261500" alt="Capa da música" loading="lazy" width="356" height="356"></button><figcaption>Capa da música<span>Embutida ou da pasta</span></figcaption></figure>
-      <figure class="wu-tile"><button class="shot" type="button"><img src="../assets/shots/wineup/tile-aurora.jpg?v=202610261500" alt="Cena Aurora na Noruega" loading="lazy" width="356" height="356"></button><figcaption>Aurora<span>Cena animada</span></figcaption></figure>
-      <figure class="wu-tile"><button class="shot" type="button"><img src="../assets/shots/wineup/tile-universe.jpg?v=202610261500" alt="Cena Galáxia" loading="lazy" width="356" height="356"></button><figcaption>Galáxia<span>Cena animada</span></figcaption></figure>
-      <figure class="wu-tile"><button class="shot" type="button"><img src="../assets/shots/wineup/tile-city.jpg?v=202610261500" alt="Cena Cidade à noite" loading="lazy" width="356" height="356"></button><figcaption>Cidade à noite<span>Cena animada</span></figcaption></figure>
-      <figure class="wu-tile"><button class="shot" type="button"><img src="../assets/shots/wineup/tile-skinart.jpg?v=202610261500" alt="Arte do skin Sci-Fi" loading="lazy" width="340" height="340"></button><figcaption>Arte do skin<span>Sci-Fi</span></figcaption></figure>
+      <figure class="wu-tile"><button class="shot" type="button"><img src="../assets/shots/wineup/tile-cover.jpg?v=202612182030" alt="Capa da música" loading="lazy" width="356" height="356"></button><figcaption>Capa da música<span>Embutida ou da pasta</span></figcaption></figure>
+      <figure class="wu-tile"><button class="shot" type="button"><img src="../assets/shots/wineup/tile-aurora.jpg?v=202612182030" alt="Cena Aurora na Noruega" loading="lazy" width="356" height="356"></button><figcaption>Aurora<span>Cena animada</span></figcaption></figure>
+      <figure class="wu-tile"><button class="shot" type="button"><img src="../assets/shots/wineup/tile-kaleido.jpg?v=202612182030" alt="Visualização Caleidoscópio" loading="lazy" width="356" height="356"></button><figcaption>Caleidoscópio<span>Visualização</span></figcaption></figure>
+      <figure class="wu-tile"><button class="shot" type="button"><img src="../assets/shots/wineup/tile-fluid.jpg?v=202612182030" alt="Visualização Tinta líquida" loading="lazy" width="356" height="356"></button><figcaption>Tinta líquida<span>Visualização</span></figcaption></figure>
+      <figure class="wu-tile"><button class="shot" type="button"><img src="../assets/shots/wineup/tile-skinart.jpg?v=202612182030" alt="Arte do skin Sci-Fi" loading="lazy" width="340" height="340"></button><figcaption>Arte do skin<span>Sci-Fi</span></figcaption></figure>
     </div>
   </section>
 
@@ -263,7 +358,7 @@
       <h2>Tags, capas e letras em ordem. Sem medo.</h2>
       <p>Uma tabela com todos os seus arquivos e o que falta em cada um. O Wineup busca os dados, mostra a prévia com o nível de confiança e só grava quando você manda, com backup e histórico para desfazer.</p>
     </div>
-    <figure class="wu-media"><button class="shot" type="button"><img src="../assets/shots/wineup/metadata.jpg?v=202610261500" alt="Janela de Metadados com o editor da música selecionada e a tabela de arquivos" loading="lazy" width="1240" height="760"></button></figure>
+    <figure class="wu-media"><button class="shot" type="button"><img src="../assets/shots/wineup/metadata.jpg?v=202612182030" alt="Janela de Metadados com o editor da música selecionada e a tabela de arquivos" loading="lazy" width="1240" height="760"></button></figure>
     <ul class="wu-list" style="max-width:860px;margin:32px auto 0;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px">
       <li><b>Corrigir tudo</b> busca tags, capas e letras das músicas com problemas.</li>
       <li><b>Busca de álbum</b> no MusicBrainz, com faixas e arquivos lado a lado.</li>
@@ -293,7 +388,7 @@
             <span class="wu-item"><svg viewBox="0 0 16 16"><g fill="currentColor"><rect x="1" y="6" width="2" height="4" rx="1"/><rect x="4.5" y="3.5" width="2" height="9" rx="1"/><rect x="8" y="1.5" width="2" height="13" rx="1"/><rect x="11.5" y="4.5" width="2" height="7" rx="1"/></g></svg><span data-no-i18n>Neon Sky</span></span>
             <span class="wu-dim" data-no-i18n>21:40</span>
           </div>
-          <figure class="wu-pop"><button class="shot" type="button"><img src="../assets/shots/wineup/tray.jpg?v=202610261500" alt="Player do Wineup aberto na barra de menus" loading="lazy" width="340" height="590"></button></figure>
+          <figure class="wu-pop"><button class="shot" type="button"><img src="../assets/shots/wineup/tray.jpg?v=202612182030" alt="Player do Wineup aberto na barra de menus" loading="lazy" width="340" height="590"></button></figure>
         </div>
       </div>
     </div>
@@ -307,8 +402,8 @@
       <p>Os Ajustes (⌘,) repetem o que a tela principal oferece: idioma, layout, tema, animação, quadro da capa, equalizador, Correção de Som e ReplayGain. E cada botão da janela explica o que faz quando você para o mouse em cima.</p>
     </div>
     <div class="wu-settings">
-      <figure><button class="shot" type="button"><img src="../assets/shots/wineup/settings-general.jpg?v=202610261500" alt="Ajustes, aba Geral: idioma, layout, tema e animação" loading="lazy" width="640" height="628"></button><figcaption class="wu-cap">Geral</figcaption></figure>
-      <figure><button class="shot" type="button"><img src="../assets/shots/wineup/settings-sound.jpg?v=202610261500" alt="Ajustes, aba Som: Correção de Som, equalizador e ReplayGain" loading="lazy" width="640" height="628"></button><figcaption class="wu-cap">Som</figcaption></figure>
+      <figure><button class="shot" type="button"><img src="../assets/shots/wineup/settings-general.jpg?v=202612182030" alt="Ajustes, aba Geral: idioma, layout, tema e animação" loading="lazy" width="640" height="628"></button><figcaption class="wu-cap">Geral</figcaption></figure>
+      <figure><button class="shot" type="button"><img src="../assets/shots/wineup/settings-sound.jpg?v=202612182030" alt="Ajustes, aba Som: Correção de Som, equalizador e ReplayGain" loading="lazy" width="640" height="628"></button><figcaption class="wu-cap">Som</figcaption></figure>
     </div>
   </section>
 
@@ -338,7 +433,7 @@
           </div>
         </div>
     <p class="ap-install-alt">Prefere baixar o .dmg? Arraste o app para Aplicativos e libere na primeira vez, com um comando ou pelos Ajustes do Sistema. <a href="../#liberar">Ver o guia completo</a>.</p>
-    <p class="ap-install-alt">No Windows, <a data-win="wineup" href="https://github.com/matthfaria96/witchmymac-release/releases/download/wineup-v1.2.0/WineupPlayer-Setup-1.2.0-x64.exe">baixe o instalador</a> e abra. Ele instala só para o seu usuário, sem pedir senha de administrador. Se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo. Prefere sem instalar? Use a <a href="https://github.com/matthfaria96/witchmymac-release/releases/download/wineup-v1.2.0/WineupPlayer-1.2.0-windows-x64.zip" data-win-zip="wineup">versão portátil (.zip)</a>.</p>
+    <p class="ap-install-alt">No Windows, <a data-win="wineup" href="https://github.com/matthfaria96/witchmymac-release/releases/download/wineup-v1.3.0/WineupPlayer-Setup-1.3.0-x64.exe">baixe o instalador</a> e abra. Ele instala só para o seu usuário, sem pedir senha de administrador. Se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo. Prefere sem instalar? Use a <a href="https://github.com/matthfaria96/witchmymac-release/releases/download/wineup-v1.3.0/WineupPlayer-1.3.0-windows-x64.zip" data-win-zip="wineup">versão portátil (.zip)</a>.</p>
   </section>
 
   <!-- FICHA -->
@@ -403,12 +498,12 @@
   </div>
 </footer>
 
-<script src="../apps.js?v=202612141400"></script>
+<script src="../apps.js?v=202612182030"></script>
 <script src="../install-command.js?v=202611071600"></script>
 <script src="../script.js?v=202611071700"></script>
 <script src="../i18n-strings.js?v=202612141400"></script>
-<script src="strings.js?v=202612072300"></script>
-<script src="page.js?v=202610271200"></script>
+<script src="strings.js?v=202612182030"></script>
+<script src="page.js?v=202612182030"></script>
 <script src="../i18n.js?v=202610271200"></script>
 <script src="../effects.js?v=202611061900"></script>
 </body>

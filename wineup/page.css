@@ -111,7 +111,29 @@ figure{margin:0}
 .wu-more h3{font-size:16px;margin-bottom:6px}
 .wu-more p{font-size:14px;color:var(--muted);line-height:1.5}
 
+/* tour: os mesmos passos do app */
+.wu-tour{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,10fr);max-width:980px;margin:0 auto;border:1px solid var(--border);border-radius:22px;overflow:hidden;background:rgba(23,20,31,.86);box-shadow:0 50px 120px -50px #000}
+.wu-tour-stage{background:linear-gradient(135deg,#4a1626,#1f1426 50%,#14111c);min-width:0;display:flex}
+.wu-tour-stage video{display:block;width:100%;height:100%;object-fit:cover}
+.wu-tour-side{display:flex;flex-direction:column;padding:38px 34px 26px;min-width:0}
+/* Todos os passos ocupam a mesma célula: a altura do cartão não pula ao trocar. */
+.wu-tour-pages{display:grid;flex:1}
+.wu-tour-page{grid-area:1/1;transition:opacity .25s,transform .25s}
+.wu-tour-page[hidden]{display:block;visibility:hidden;opacity:0;transform:translateX(14px);transition:none}
+.wu-tour-page h3{font-size:26px;letter-spacing:-.02em;margin-bottom:12px}
+.wu-tour-page > p:not(.wu-kicker){color:#d6d3e6;line-height:1.6}
+.wu-tour-page .wu-list{margin-top:18px;gap:9px}
+.wu-tour-nav{display:flex;align-items:center;gap:10px;margin-top:26px}
+.wu-tour-nav .btn-primary{background:linear-gradient(120deg,#e8742a,#c2185b)}
+.wu-tour-nav .btn[disabled]{visibility:hidden}
+.wu-tour-dots{display:flex;margin-right:auto}
+.wu-tour-dots button{width:15px;height:24px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.wu-tour-dots button::before{content:"";width:7px;height:7px;border-radius:9px;background:#ffffff38;transition:width .2s,background .2s}
+.wu-tour-dots button[aria-current]{width:26px}
+.wu-tour-dots button[aria-current]::before{width:18px;background:var(--c)}
+
 @media (max-width:960px){
+  .wu-tour{grid-template-columns:minmax(0,1fr)}
   .wu-split,.wu-split.reverse{grid-template-columns:minmax(0,1fr);gap:32px}
   .wu-split.reverse .wu-copy{order:0}
   .wu-skins{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -121,6 +143,8 @@ figure{margin:0}
   .wu-float{display:none}
 }
 @media (max-width:640px){
+  .wu-tour-side{padding:26px 20px 20px}
+  .wu-tour-page h3{font-size:23px}
   .wu-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
   .wu-skins,.wu-settings,.wu-pair,.wu-more{grid-template-columns:minmax(0,1fr)}
   .wu-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -128,4 +152,4 @@ figure{margin:0}
   .wu-tabs button{padding:8px 13px;font-size:13px}
   .wu-bar{left:0;right:0}
 }
-@media (prefers-reduced-motion:reduce){.wu-panel{animation:none}.wu-skin{transition:none}}
+@media (prefers-reduced-motion:reduce){.wu-panel{animation:none}.wu-tour-page{transition:none}.wu-skin{transition:none}}

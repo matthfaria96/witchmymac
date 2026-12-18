@@ -6,6 +6,24 @@
     <description>Atualizações do Wineup Player</description>
     <language>pt-BR</language>
     <item>
+      <title>Wineup Player 1.3.0</title>
+      <pubDate>Fri, 18 Dec 2026 23:08:53 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Tour de boas-vindas com oito passos animados. Para rever: Wineup Player › Conhecer o Wineup.</li>
+<li>Seis pontinhos no título de cada painel mostram onde arrastar. Com o botão direito dá para mover sem arrastar e voltar ao original.</li>
+<li>Oito visualizações no estilo do MilkDrop no quadro da capa.</li>
+<li>Passeios de carro, de bike e a pé por cidades do mundo, sem som. Vêm do YouTube e só abrem com a sua permissão.</li>
+<li>Uma galeria só para tudo o que aparece no quadro da capa.</li>
+<li>Compacto bem mais estreito, com botões EQ e PL, e barra de cima mais leve.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/wineup-v1.3.0/WineupPlayer-1.3.0.dmg" length="31582427" type="application/octet-stream" sparkle:edSignature="8L9q2jh4n6B+MJUFr9crnAQWlZIo6ZyaHb64U11MBPcg64WZJbOJDDKRl7n323DlsAcjjL0gJJlggBl1srZqAw=="/>
+    </item>
+    <item>
       <title>Wineup Player 1.2.0</title>
       <pubDate>Tue, 08 Dec 2026 02:14:45 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
