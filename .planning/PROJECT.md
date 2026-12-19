@@ -2,7 +2,7 @@
 
 ## What This Is
 Hub GSD do portfólio do Matheus Faria. Este repo é o site (witchmymac.com) e o "comandador geral" das tarefas que
-cruzam vários apps. Cada app vive no seu próprio repositório em `~/Documents/VSCode Temp/`.
+cruzam vários apps. Cada app vive no seu próprio repositório em `~/Documents/Projetos/`.
 
 ## Apps
 | App | Repo | Stack | Licença |

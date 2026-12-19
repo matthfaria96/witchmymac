@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="../effects.css?v=202611061900">
 <link rel="stylesheet" href="../gatekeeper.css?v=202611071600">
 <link rel="stylesheet" href="../app-page.css?v=202610250700">
-<link rel="stylesheet" href="page.css?v=202612141700">
+<link rel="stylesheet" href="page.css?v=202612191800">
 </head>
 <body class="app-page" data-app="animeherodeluxe">
 <div class="bg" aria-hidden="true"><div class="stars"></div><div class="glow glow-a"></div><div class="glow glow-b"></div></div>
@@ -55,7 +55,7 @@
 <!-- TOPO -->
   <section class="wu-hero container">
     <a class="ap-back" href="../#animeherodeluxe">← Todos os apps</a>
-    <img src="../assets/icons/animeherodeluxe.png?v=202612141700" alt="" class="ap-icon" width="112" height="112">
+    <img src="../assets/icons/animeherodeluxe.png?v=202612161200" alt="" class="ap-icon" width="112" height="112">
     <p class="eyebrow">Jogo de guitarra com aberturas de anime</p>
     <h1>Anime <span>Hero</span> Deluxe</h1>
     <p class="lead">Pegue o teclado ou o controle e toque as aberturas dos seus animes favoritos, com o vídeo da abertura rolando atrás da pista. Cinco botões, energia que solta raios na pista e um placar com cara de fliperama.</p>
@@ -66,36 +66,85 @@
     </div>
     <p class="req"><span data-version="animeherodeluxe" data-no-i18n></span> macOS 12 ou mais novo (Apple Silicon e Intel) · Windows 10 e 11 (64 bits) · Gratuito</p>
 
-    <div class="wu-stage">
-      <figure class="wu-main"><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/energia.jpg?v=202612141700" alt="Pista com a energia ativa: raios nas duas bordas, o vídeo da abertura atrás e o placar no canto" width="1600" height="900"></button></figure>
+    <div class="ahd-fan">
+      <figure class="ahd-side l"><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/musicas.jpg?v=202612161200" alt="Grade de músicas ordenada por anime" width="1600" height="900"></button></figure>
+      <figure class="ahd-side r"><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/resultado.jpg?v=202612161200" alt="Tela de resultado com porcentagem, estrelas e pontos" width="1600" height="900"></button></figure>
+      <figure class="ahd-main"><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/energia.jpg?v=202612182000" alt="Pista com a energia ativa: raios nas duas bordas, o vídeo da abertura atrás e o placar no canto" width="1600" height="900"></button></figure>
     </div>
 
     <div class="wu-stats">
       <div><b>5</b><span>botões, como no Guitar Hero</span></div>
       <div><b>4</b><span>níveis de dificuldade</span></div>
-      <div><b>2</b><span>temas de pista</span></div>
+      <div><b>4</b><span>temas de pista</span></div>
       <div><b>0</b><span>anúncios ou rastreamento</span></div>
     </div>
   </section>
 
-  <!-- JOGO -->
+  <!-- VÍDEO -->
   <section class="section container wu-chapter">
     <div class="section-head">
-      <p class="wu-kicker">No palco</p>
-      <h2>A abertura toca, você segura a guitarra.</h2>
-      <p>Cada música traz o vídeo da abertura no fundo. O placar, o multiplicador e a energia ficam no canto de baixo, deixando o vídeo livre no meio da tela.</p>
+      <p class="wu-kicker">Apresentação</p>
+      <h2>Veja o jogo em ação.</h2>
+      <p>Um passeio pelo Anime Hero Deluxe: a biblioteca, os temas da pista, a energia e uma música do começo ao fim.</p>
     </div>
-    <div class="wu-tabset">
-      <div class="wu-tabs" role="tablist" aria-label="Jogo">
-        <button type="button" role="tab" id="t-energia" aria-controls="p-energia">Energia</button>
-        <button type="button" role="tab" id="t-abertura" aria-controls="p-abertura">Agora tocando</button>
-        <button type="button" role="tab" id="t-resultado" aria-controls="p-resultado">Resultado</button>
-        <button type="button" role="tab" id="t-redondo" aria-controls="p-redondo">Tema redondo</button>
+    <div class="ahd-video">
+      <iframe src="https://www.youtube-nocookie.com/embed/2QbKwgmcTj0?rel=0" title="Apresentação do Anime Hero Deluxe" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- TEMAS -->
+  <section class="section container wu-chapter">
+    <div class="section-head">
+      <p class="wu-kicker">Quatro temas</p>
+      <h2>Uma pista para cada gosto.</h2>
+      <p>Troque o visual da guitarra nas Configurações: mudam a pista, as notas, os botões e o placar. A música e a sincronia continuam as mesmas.</p>
+    </div>
+    <div class="wu-tabset ahd-themes">
+      <div class="wu-tabs" role="tablist" aria-label="Quatro temas">
+        <button type="button" role="tab" id="t-arena" aria-controls="p-arena">Arena</button>
+        <button type="button" role="tab" id="t-retangular" aria-controls="p-retangular">Retangular</button>
+        <button type="button" role="tab" id="t-redondo" aria-controls="p-redondo">Redondo</button>
+        <button type="button" role="tab" id="t-minimalista" aria-controls="p-minimalista">Minimalista</button>
       </div>
-      <div class="wu-panel" role="tabpanel" id="p-energia" aria-labelledby="t-energia"><figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/energia.jpg?v=202612141700" alt="Energia ativa com raios nas bordas da pista" loading="lazy" width="1600" height="900"></button><figcaption class="wu-cap">Encha a barra de energia e solte: um som avisa quando ela está pronta, e raios correm pelas duas bordas da pista.</figcaption></figure></div>
-      <div class="wu-panel" role="tabpanel" id="p-abertura" aria-labelledby="t-abertura" hidden><figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/abertura.jpg?v=202612141700" alt="Faixa Agora tocando no começo da música" loading="lazy" width="1600" height="900"></button><figcaption class="wu-cap">A faixa "Agora tocando" apresenta a música, o anime e a banda no começo de cada partida.</figcaption></figure></div>
-      <div class="wu-panel" role="tabpanel" id="p-resultado" aria-labelledby="t-resultado" hidden><figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/resultado.jpg?v=202612141700" alt="Tela de resultado com porcentagem, estrelas e pontos" loading="lazy" width="1600" height="900"></button><figcaption class="wu-cap">No fim, a nota, a porcentagem, as estrelas, os pontos e a maior sequência. Errou nada? Vem confete e Full Combo.</figcaption></figure></div>
-      <div class="wu-panel" role="tabpanel" id="p-redondo" aria-labelledby="t-redondo" hidden><figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/redondo.jpg?v=202612141700" alt="A mesma pista no tema de botões redondos" loading="lazy" width="1600" height="900"></button><figcaption class="wu-cap">Prefere botões redondos? O segundo tema troca as notas e os botões da pista, e a energia funciona igual.</figcaption></figure></div>
+      <div class="wu-panel" role="tabpanel" id="p-arena" aria-labelledby="t-arena"><figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/tema-arena.jpg?v=202612182000" alt="Pista no tema Arena" loading="lazy" width="1600" height="900"></button><figcaption class="wu-cap">Notas e painéis de vidro com luz de néon. Na sobrecarga, raios correm pelas bordas e a pista inteira fica roxa.</figcaption></figure></div>
+      <div class="wu-panel" role="tabpanel" id="p-retangular" aria-labelledby="t-retangular" hidden><figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/tema-retangular.jpg?v=202612182000" alt="Pista no tema Retangular" loading="lazy" width="1600" height="900"></button><figcaption class="wu-cap">Notas e botões em bloco, como nos jogos de banda.</figcaption></figure></div>
+      <div class="wu-panel" role="tabpanel" id="p-redondo" aria-labelledby="t-redondo" hidden><figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/tema-redondo.jpg?v=202612182000" alt="Pista no tema Redondo" loading="lazy" width="1600" height="900"></button><figcaption class="wu-cap">Botões em anel e notas em disco, como nos jogos de guitarra clássicos.</figcaption></figure></div>
+      <div class="wu-panel" role="tabpanel" id="p-minimalista" aria-labelledby="t-minimalista" hidden><figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/tema-minimalista.jpg?v=202612182000" alt="Pista no tema Minimalista" loading="lazy" width="1600" height="900"></button><figcaption class="wu-cap">Pista larga e lisa, com o desempenho e a energia nas bordas e o vídeo livre em volta.</figcaption></figure></div>
+    </div>
+  </section>
+
+  <!-- ENERGIA -->
+  <section class="section container wu-chapter">
+    <div class="wu-split reverse">
+      <div class="wu-copy">
+        <p class="wu-kicker">Energia</p>
+        <h2>Encha a barra e solte os raios.</h2>
+        <p>Acerte as frases marcadas para carregar a energia. Quando ela ficar pronta, aperte o botão: os pontos dobram e raios correm pelas duas bordas da pista.</p>
+        <ul class="wu-list">
+          <li><b>Autopalhetada</b>: basta apertar a cor na hora da nota.</li>
+          <li><b>Multiplicador até 4x</b>, e 8x com a energia ativa.</li>
+          <li><b>Abertura no fundo</b>: o vídeo do anime toca atrás da pista.</li>
+        </ul>
+      </div>
+      <div class="wu-media ahd-stack">
+        <figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/raios.jpg?v=202612182000" alt="Energia ativa com raios nas bordas da pista" loading="lazy" width="1600" height="900"></button></figure>
+        <figure class="ahd-inset"><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/abertura.jpg?v=202612182000" alt="Faixa Agora tocando no começo da música" loading="lazy" width="1600" height="900"></button></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTROLES -->
+  <section class="section container wu-chapter">
+    <div class="ahd-controls">
+      <div class="ahd-controls-copy">
+        <p class="wu-kicker">Controles</p>
+        <h2>Teclado ou controle, sem configurar.</h2>
+        <p>O esquema é fixo e os dois funcionam juntos: é só conectar e tocar.</p>
+      </div>
+      <div class="ahd-pad" data-no-i18n aria-hidden="true">
+        <div class="ahd-row"><span class="ahd-dev">⌨</span><kbd style="--k:#34d399">Q</kbd><kbd style="--k:#f87171">W</kbd><kbd style="--k:#facc15">E / I</kbd><kbd style="--k:#60a5fa">O</kbd><kbd style="--k:#fb923c">P</kbd><kbd class="ahd-sp" style="--k:#7dd3fc">Shift ★</kbd></div>
+        <div class="ahd-row"><span class="ahd-dev">🎮</span><kbd style="--k:#34d399">L2</kbd><kbd style="--k:#f87171">L1</kbd><kbd style="--k:#facc15">R1</kbd><kbd style="--k:#60a5fa">R2</kbd><kbd style="--k:#fb923c">✕</kbd><kbd class="ahd-sp" style="--k:#7dd3fc">△ ★</kbd></div>
+      </div>
     </div>
   </section>
 
@@ -112,14 +161,26 @@
           <li><b>Fácil, Médio, Difícil e Expert</b>, com charts que seguem a música inteira.</li>
         </ul>
       </div>
-      <div class="wu-media"><figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/musicas.jpg?v=202612141700" alt="Grade de músicas ordenada por anime" loading="lazy" width="1600" height="900"></button></figure></div>
+      <div class="wu-media"><figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/musicas.jpg?v=202612161200" alt="Grade de músicas ordenada por anime" loading="lazy" width="1600" height="900"></button></figure></div>
     </div>
   </section>
 
   <section class="section container wu-chapter">
     <div class="wu-pair">
-      <figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/bandas.jpg?v=202612141700" alt="Músicas ordenadas por banda, com fotos" loading="lazy" width="1600" height="900"></button><figcaption>Toda banda vira um cartão com foto</figcaption></figure>
-      <figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/dificuldade.jpg?v=202612141700" alt="Escolha da dificuldade" loading="lazy" width="1600" height="900"></button><figcaption>Quatro dificuldades para cada música</figcaption></figure>
+      <figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/bandas.jpg?v=202612161200" alt="Músicas ordenadas por banda, com fotos" loading="lazy" width="1600" height="900"></button><figcaption>Toda banda vira um cartão com foto</figcaption></figure>
+      <figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/dificuldade.jpg?v=202612161200" alt="Escolha da dificuldade" loading="lazy" width="1600" height="900"></button><figcaption>Quatro dificuldades para cada música</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- RESULTADO -->
+  <section class="section container wu-chapter">
+    <div class="wu-split reverse">
+      <div class="wu-copy">
+        <p class="wu-kicker">Resultado</p>
+        <h2>Fechou a música? Hora da nota.</h2>
+        <p>No fim, a nota, a porcentagem, as estrelas, os pontos e a maior sequência. Errou nada? Vem confete e Full Combo.</p>
+      </div>
+      <div class="wu-media"><figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/resultado.jpg?v=202612161200" alt="Tela de resultado com porcentagem, estrelas e pontos" loading="lazy" width="1600" height="900"></button></figure></div>
     </div>
   </section>
 
@@ -135,7 +196,7 @@
           <li><b>As músicas ficam</b> quando você atualiza ou reinstala o jogo.</li>
         </ul>
       </div>
-      <div class="wu-media"><figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/importar.jpg?v=202612141700" alt="Configurações, aba Músicas, com os botões de importar" loading="lazy" width="1600" height="900"></button></figure></div>
+      <div class="wu-media"><figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/importar.jpg?v=202612161200" alt="Configurações, aba Músicas, com os botões de importar" loading="lazy" width="1600" height="900"></button></figure></div>
     </div>
   </section>
 
@@ -147,10 +208,10 @@
       <p>A versão de celular é jogada com o aparelho em pé: o vídeo da abertura fica no topo, a pista embaixo, e você toca nos quatro botões com os dedões. Por enquanto ela é um protótipo web (PWA), ainda sem link público.</p>
     </div>
     <div class="ahd-phones">
-      <figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/celular-inicio.jpg?v=202612141700" alt="Tela inicial do celular com o logo e as capas" loading="lazy" width="600" height="1300"></button><figcaption>Início</figcaption></figure>
-      <figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/celular-musicas.jpg?v=202612141700" alt="Biblioteca de músicas no celular" loading="lazy" width="600" height="1300"></button><figcaption>Músicas por anime</figcaption></figure>
-      <figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/celular-jogo.jpg?v=202612141700" alt="Partida no celular com a pista de quatro botões" loading="lazy" width="600" height="1300"></button><figcaption>Quatro botões</figcaption></figure>
-      <figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/celular-energia.jpg?v=202612141700" alt="Partida no celular com a energia ativa" loading="lazy" width="600" height="1300"></button><figcaption>Energia: toque na estrela</figcaption></figure>
+      <figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/celular-inicio.jpg?v=202612161200" alt="Tela inicial do celular com o logo e as capas" loading="lazy" width="600" height="1300"></button><figcaption>Início</figcaption></figure>
+      <figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/celular-musicas.jpg?v=202612161200" alt="Biblioteca de músicas no celular" loading="lazy" width="600" height="1300"></button><figcaption>Músicas por anime</figcaption></figure>
+      <figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/celular-jogo.jpg?v=202612161200" alt="Partida no celular com a pista de quatro botões" loading="lazy" width="600" height="1300"></button><figcaption>Quatro botões</figcaption></figure>
+      <figure><button class="shot" type="button"><img src="../assets/shots/animeherodeluxe/celular-energia.jpg?v=202612182000" alt="Partida no celular com a energia ativa" loading="lazy" width="600" height="1300"></button><figcaption>Energia: toque na estrela</figcaption></figure>
     </div>
   </section>
 
@@ -158,8 +219,8 @@
   <section class="section container">
     <div class="section-head"><h2>E mais um pouco</h2></div>
     <div class="wu-more">
-      <article class="card"><h3>Teclado ou controle</h3><p>Joga com o teclado ou com um controle, num esquema de botões fixo e simples.</p></article>
-      <article class="card"><h3>Dois temas</h3><p>Pista com botões redondos ou retangulares, e a energia funciona nos dois.</p></article>
+      <article class="card"><h3>Quatro temas</h3><p>Arena, Retangular, Redondo e Minimalista, e a energia funciona nos quatro.</p></article>
+      <article class="card"><h3>Busca atualização</h3><p>Em Configurações › Geral, um botão confere se saiu versão nova e abre o download.</p></article>
       <article class="card"><h3>Menu com capas</h3><p>As capas das aberturas passam no menu principal enquanto a música toca.</p></article>
       <article class="card"><h3>Baseado no YARG</h3><p>Feito a partir do YARG, um jogo de ritmo de código aberto.</p></article>
     </div>
@@ -253,12 +314,12 @@
   </div>
 </footer>
 
-<script src="../apps.js?v=202612141400"></script>
+<script src="../apps.js?v=202612182000"></script>
 <script src="../install-command.js?v=202611071600"></script>
 <script src="../script.js?v=202611221200"></script>
-<script src="../i18n-strings.js?v=202612141400"></script>
-<script src="strings.js?v=202612141700"></script>
-<script src="page.js?v=202612141700"></script>
+<script src="../i18n-strings.js?v=202612182000"></script>
+<script src="strings.js?v=202612191800"></script>
+<script src="page.js?v=202612161200"></script>
 <script src="../i18n.js?v=202610271200"></script>
 <script src="../effects.js?v=202611061900"></script>
 </body>
