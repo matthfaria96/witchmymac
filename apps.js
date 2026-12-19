@@ -26,5 +26,5 @@ window.WITCH_APPS = Object.freeze({
   animelocalizationstudio: Object.freeze({ repo: 'anime-localization-studio', tag: 'v0.29.0', file: 'AnimeLocalizationStudio-0.29.0.dmg', published: true, app: 'Anime Localization Studio.app' }),
   wormlink:     Object.freeze({ repo: 'Wormlink',      tag: 'v0.2.4',        file: 'Wormlink-0.2.4.dmg',     published: true, app: 'Wormlink.app' }),
   bunnygrid:    Object.freeze({ repo: 'BunnyGrid',     tag: 'v0.4.1',        file: 'BunnyGrid-0.4.1.dmg',    published: true, app: 'BunnyGrid.app' }),
-  animeherodeluxe: Object.freeze({ repo: 'witchmymac-release', tag: 'v0.1.0', file: 'AnimeHeroDeluxe-0.1.0.dmg', published: true, app: 'Anime Hero Deluxe.app' }),
+  animeherodeluxe: Object.freeze({ repo: 'witchmymac-release', tag: 'animeherodeluxe-v0.4.0', file: 'AnimeHeroDeluxe-0.4.0.dmg', published: true, app: 'Anime Hero Deluxe.app' }),
 });
