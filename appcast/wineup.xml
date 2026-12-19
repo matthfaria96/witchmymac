@@ -6,6 +6,22 @@
     <description>Atualizações do Wineup Player</description>
     <language>pt-BR</language>
     <item>
+      <title>Wineup Player 1.3.1</title>
+      <pubDate>Sat, 19 Dec 2026 15:58:58 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>O Wineup do Mac agora é o mesmo app do Windows, feito do zero com um novo motor. A sua biblioteca, listas e ajustes continuam onde estavam.</li>
+<li>O som não fica mais reconectando quando o Mac demora para entregar o áudio.</li>
+<li>O Sobre mostra o número certo da versão.</li>
+<li>Traduções que faltavam.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/wineup-v1.3.1/WineupPlayer-1.3.1.dmg" length="47010525" type="application/octet-stream" sparkle:edSignature="sm73rbCoXXrJdkGzj1gfWtRkFOUy1rPXkLWy7PYvJZcD3Bobahl7DNiqXqATCwA0kwlFrJ6PaGYOV1kWIzGnBg=="/>
+    </item>
+    <item>
       <title>Wineup Player 1.3.0</title>
       <pubDate>Fri, 18 Dec 2026 23:08:53 +0000</pubDate>
       <sparkle:version>6</sparkle:version>
