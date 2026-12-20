@@ -5,6 +5,11 @@
     <link>https://witchmymac.com/appcast/wineup-windows.xml</link>
     <language>pt-BR</language>
     <item>
+      <title>Wineup Player 1.3.2</title>
+      <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/wineup-v1.3.2/WineupPlayer-Setup-1.3.2-x64.exe" length="27015224" type="application/octet-stream" sparkle:edSignature="mcnbhYe+BWL1QBBp3or/JtFL83bHOJXu9iS41eXLxRXvA6jdq0gPtbyg5S/KU9AARoyUZdRRAPQm51FeWtOmCA=="/>
+    </item>
+    <item>
       <title>Wineup Player 1.3.1</title>
       <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
       <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/wineup-v1.3.1/WineupPlayer-Setup-1.3.1-x64.exe" length="26922677" type="application/octet-stream" sparkle:edSignature="GNuFQlaOmyXUJ9Z2kkDOA4Qo1RiGLL8ZLS6OdO67xl2I1xc4HntjNKavhcvEVNxPf1Zdl+yue+iI60hLIGr7Ag=="/>

@@ -6,6 +6,21 @@
     <description>Atualizações do Wineup Player</description>
     <language>pt-BR</language>
     <item>
+      <title>Wineup Player 1.3.2</title>
+      <pubDate>Sun, 20 Dec 2026 16:46:57 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Clique numa linha da letra</b> e a música vai direto para aquele trecho.</li>
+<li>Letras sincronizadas com outra versão da música (ao vivo, remix) são reconhecidas e não são usadas: o Wineup busca a certa.</li>
+<li>No painel de letras dá para buscar outra letra, voltar à do arquivo, ajustar ou salvar a nova (com backup e desfazer).</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/wineup-v1.3.2/WineupPlayer-1.3.2.dmg" length="47129257" type="application/octet-stream" sparkle:edSignature="gyTWJ9fb4ZuXU07Uhs7ryABsBdBW0voc1mXequuH7Xu1tFp8JDztSRBe1w79wA0kZ9XgRtEejgpC/lhgf0XyCw=="/>
+    </item>
+    <item>
       <title>Wineup Player 1.3.1</title>
       <pubDate>Sat, 19 Dec 2026 15:58:58 +0000</pubDate>
       <sparkle:version>8</sparkle:version>
