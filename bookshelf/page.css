@@ -110,6 +110,7 @@ figure{margin:0}
 .wu-more .card::before{background:radial-gradient(300px 150px at 0 -20%,#3fb8af 0,transparent 70%)}
 .wu-more h3{font-size:16px;margin-bottom:6px}
 .wu-more p{font-size:14px;color:var(--muted);line-height:1.5}
+.wu-more .wide{grid-column:1/-1}
 
 @media (max-width:960px){
   .wu-split,.wu-split.reverse{grid-template-columns:minmax(0,1fr);gap:32px}
