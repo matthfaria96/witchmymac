@@ -49,9 +49,24 @@ async function latestWindowsUrl(key, portable) {
   throw new Error(`Nada de Windows para ${key}`);
 }
 
-// Links data-win="<chave>" (instalador) e data-win-zip="<chave>" (portátil): o href do HTML é
-// o reserva, trocado pelo arquivo do release mais novo.
+// Android: o .apk do release mais recente que tenha um.
+async function latestApkUrl(key) {
+  for (const release of await allReleases()) {
+    if (!release.tag_name.startsWith(`${key}-v`)) continue;
+    const apk = (release.assets || []).find((a) => a.name.endsWith('.apk'));
+    if (apk) return apk.browser_download_url;
+  }
+  throw new Error(`Nenhum .apk para ${key}`);
+}
+
+// Links data-win="<chave>" (instalador), data-win-zip="<chave>" (portátil) e data-apk="<chave>"
+// (Android): o href do HTML é o reserva, trocado pelo arquivo do release mais novo.
 function updateWindowsLinks() {
+  document.querySelectorAll('[data-apk]').forEach((link) => {
+    latestApkUrl(link.dataset.apk)
+      .then((url) => { link.href = url; })
+      .catch(() => { /* mantém o link do HTML */ });
+  });
   document.querySelectorAll('[data-win], [data-win-zip]').forEach((link) => {
     const portable = 'winZip' in link.dataset;
     latestWindowsUrl(portable ? link.dataset.winZip : link.dataset.win, portable)
