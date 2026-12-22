@@ -27,5 +27,5 @@ window.WITCH_APPS = Object.freeze({
   wormlink:     Object.freeze({ repo: 'Wormlink',      tag: 'v0.2.4',        file: 'Wormlink-0.2.4.dmg',     published: true, app: 'Wormlink.app' }),
   bunnygrid:    Object.freeze({ repo: 'BunnyGrid',     tag: 'v0.4.1',        file: 'BunnyGrid-0.4.1.dmg',    published: true, app: 'BunnyGrid.app' }),
   animeherodeluxe: Object.freeze({ repo: 'witchmymac-release', tag: 'animeherodeluxe-v0.4.0', file: 'AnimeHeroDeluxe-0.4.0.dmg', published: true, app: 'Anime Hero Deluxe.app' }),
-  bookshelf: Object.freeze({ repo: 'witchmymac-release', tag: 'bookshelf-v1.0.0', file: 'Bookshelf-1.0.0.dmg', published: true, app: 'Bookshelf.app' }),
+  bookshelf: Object.freeze({ repo: 'witchmymac-release', tag: 'bookshelf-v1.0.1', file: 'Bookshelf-1.0.1.dmg', published: true, app: 'Bookshelf.app' }),
 });
