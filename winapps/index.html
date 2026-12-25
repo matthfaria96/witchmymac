@@ -71,7 +71,7 @@
     <div class="wu-stats">
       <div><b>0</b><span>máquinas virtuais</span></div>
       <div><b>1</b><span>arrastar para instalar</span></div>
-      <div><b>11.21</b><span>versão do motor de compatibilidade</span></div>
+      <div><b>11.23</b><span>versão do motor de compatibilidade</span></div>
       <div><b>R$ 0</b><span>sem assinatura, sem anúncios</span></div>
     </div>
   </section>
@@ -120,7 +120,7 @@
         <ul class="wu-list">
           <li><b>Power BI Desktop</b>: relatórios, Power Query e visuais, que não abrem no Wine comum.</li>
           <li><b>Notepad++, 7-Zip, SumatraPDF, PuTTY e Everything</b>: abrem como apps do Mac.</li>
-          <li><b>Jogos em Direct3D 10 e 11</b> desenhados pelo Metal, o gráfico nativo do Mac.</li>
+          <li><b>Jogos em Direct3D 9 a 12</b> desenhados pelo Metal, o gráfico nativo do Mac.</li>
         </ul>
       </div>
       <div class="wu-media"><figure><button class="shot" type="button"><img src="../assets/shots/winapps/compat-dark.jpg?v=202611081900" alt="Aba Compatibilidade com a lista de programas testados e os selos" loading="lazy" width="1100" height="612"></button></figure></div>
@@ -146,11 +146,11 @@
           <tr><th>Barra de título do Mac em programas com barra própria</th><td class="no">Não</td><td class="no">Não</td><td class="wa-us yes">Sim</td></tr>
           <tr><th>WebView2 (navegador embutido) pelo Metal</th><td class="no">Não</td><td>Limitado</td><td class="wa-us yes">Sim</td></tr>
           <tr><th>Power BI Desktop</th><td class="no">Não abre</td><td class="no">Não suportado</td><td class="wa-us yes">Funciona</td></tr>
-          <tr><th>Direct3D 12</th><td class="no">Não</td><td class="yes">Sim</td><td class="wa-us">Ainda não</td></tr>
+          <tr><th>Direct3D 12</th><td class="no">Não</td><td class="yes">Sim</td><td class="wa-us yes">Sim</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="wu-cap">O CrossOver ainda leva vantagem no Direct3D 12 e no suporte comercial.</p>
+    <p class="wu-cap">O CrossOver ainda leva vantagem no suporte comercial.</p>
   </section>
 
   <!-- ARQUIVOS -->
@@ -175,9 +175,10 @@
       <div class="wu-copy">
         <p class="wu-kicker">Jogos</p>
         <h2>Direct3D pelo Metal.</h2>
-        <p>Jogos em Direct3D 10 e 11 são desenhados pelo Metal, sem passar pelo OpenGL. A janela pode ser redimensionada, minimizar não perde a imagem, e o X fecha o jogo como no Windows.</p>
+        <p>Jogos em Direct3D 9, 10, 11 e 12 são desenhados pelo Metal, sem passar pelo OpenGL. A janela pode ser redimensionada, minimizar não perde a imagem, e o X fecha o jogo como no Windows.</p>
         <ul class="wu-list">
-          <li><b>RubinOT</b>: joga bem; quando a sessão cai, o WinApps reabre o cliente sozinho.</li>
+          <li><b>RubinOT</b>: instala pelos Recomendados e se atualiza sozinho; quando a sessão cai, o WinApps reabre o cliente.</li>
+          <li><b>Travou?</b> Forçar Encerrar e Reabrir no menu do programa, e um relatório de diagnóstico em um clique.</li>
           <li><b>Controles de jogo</b> opcionais, desligados por padrão para não gastar CPU à toa.</li>
         </ul>
       </div>
@@ -209,7 +210,7 @@
     <div class="section-head"><h2>E mais um pouco</h2></div>
     <div class="wu-more">
       <article class="card"><h3>Um ambiente para todos</h3><p>Todos os programas dividem o mesmo Windows: nada é copiado por programa, e o disco agradece.</p></article>
-      <article class="card"><h3>Motor atualizado</h3><p>Baseado no Wine Staging 11.21, com correções próprias para janelas, menus, WebView2 e gráficos.</p></article>
+      <article class="card"><h3>Motor atualizado</h3><p>Baseado no Wine Staging 11.23, com correções próprias para janelas, menus, WebView2 e gráficos. No macOS 27, roda sem o Rosetta.</p></article>
       <article class="card"><h3>Sem máquina virtual</h3><p>Sem instalar o Windows, sem licença e com bem menos memória que uma VM.</p></article>
       <article class="card"><h3>Código aberto</h3><p>O app é GPL-3.0 e as correções do motor são LGPL, como o Wine. Tudo no GitHub.</p></article>
     </div>
@@ -235,7 +236,7 @@
   <section class="section container narrow">
     <dl class="ap-facts">
       <div><dt>Versão</dt><dd><span data-version="winapps" data-no-i18n>—</span> · <a data-releases="winapps" href="#">Novidades</a></dd></div>
-      <div><dt>Requer</dt><dd>macOS 14 Sonoma ou mais novo, com o Rosetta 2</dd></div>
+      <div><dt>Requer</dt><dd>macOS 14 Sonoma ou mais novo, com o Rosetta 2 (no macOS 27, sem o Rosetta)</dd></div>
       <div><dt>Processador</dt><dd>Apple Silicon</dd></div>
       <div><dt>Idioma</dt><dd>Inglês e português do Brasil</dd></div>
       <div><dt>Licença</dt><dd>GPL-3.0 (o app) e LGPL-2.1 (as correções do motor), código aberto</dd></div>
