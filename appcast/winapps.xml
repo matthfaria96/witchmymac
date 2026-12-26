@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>WinApps</title>
+    <link>https://witchmymac.com/appcast/winapps.xml</link>
+    <description>Atualizações do WinApps</description>
+    <language>pt-BR</language>
+    <item>
+      <title>WinApps 2.4.6</title>
+      <pubDate>Sat, 26 Dec 2026 04:55:32 +0000</pubDate>
+      <sparkle:version>246</sparkle:version>
+      <sparkle:shortVersionString>2.4.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Atualização automática: o WinApps avisa quando sai uma versão nova e instala com um clique (Ajustes › WinApps).</li>
+<li>Compartilhar resultados: diga como um programa funcionou (menu do programa ou o aviso em Instalados) e, se quiser, a resposta vai anônima para melhorar a lista de compatibilidade.</li>
+<li>Vídeos do Windows aparecem: players e jogos que usam o Media Foundation ou o DirectShow (PotPlayer, cenas de vídeo de jogos) mostram a imagem no motor novo e no Intel.</li>
+<li>Aba Compatibilidade com 840 programas e jogos, resultado por motor, previsão para os ainda não testados e "Conferir um Programa" para qualquer .exe.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.6/WinApps-2.4.6.dmg" length="559664219" type="application/octet-stream" sparkle:edSignature="kP+zZ7GGDwKqeUwZiWBUtv/7rvINt/G8BayhpDV+xnmcVMxemZ6szHBzdhCZHDhapVehiISl2EJd84y3cVG+Dg=="/>
+    </item>
+  </channel>
+</rss>
