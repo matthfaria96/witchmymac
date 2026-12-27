@@ -6,6 +6,24 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.8</title>
+      <pubDate>Sun, 27 Dec 2026 07:53:33 +0000</pubDate>
+      <sparkle:version>248</sparkle:version>
+      <sparkle:shortVersionString>2.4.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Um ambiente Windows só: os ambientes antigos foram unidos no Principal, com programas, jogos e configurações preservados. Os atalhos continuam funcionando.</li>
+<li>Este computador mostra só os discos de verdade — Windows (C:) e Mac (M:) — sem repetir o mesmo disco três vezes; um clique seleciona, dois abrem.</li>
+<li>Explorador em detalhes redesenhado no estilo do Windows 11: seleção com um clique, realce, cabeçalhos clicáveis e arrastar/soltar.</li>
+<li>Área de trabalho: "Entrar no Windows" ocupa a tela útil sem duplicar o fundo atrás do menu bar e do Dock; abrir programas, Explorador ou Configurações pela área de trabalho entra nela automaticamente, com as janelas por cima.</li>
+<li>Ficou só o papel de parede padrão; os outros dois embutidos saíram. Janelas abertas pelo menu de botão direito agora fecham sem bagunçar o foco.</li>
+<li>Jogos começa em Gerenciar plataformas, seguido de Todos os jogos (a tela inicial saiu). Em Instalados, ficam Todos, Favoritos e Recentes.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.8/WinApps-2.4.8.dmg" length="562501949" type="application/octet-stream" sparkle:edSignature="HP1reLESlW76kJuH5bVSpkxTxmh36qXWoUzjD/g8bym3OP+GKLQiYMC8nRyvO+euahDPxlghiNkPspCBjCoNAw=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.7</title>
       <pubDate>Sun, 27 Dec 2026 06:56:33 +0000</pubDate>
       <sparkle:version>247</sparkle:version>
