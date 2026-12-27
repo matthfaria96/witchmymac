@@ -6,6 +6,23 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.7</title>
+      <pubDate>Sun, 27 Dec 2026 06:56:33 +0000</pubDate>
+      <sparkle:version>247</sparkle:version>
+      <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Aba Windows vira uma área de trabalho completa: janelas, barra de tarefas, Iniciar com busca, menus do Windows 11, Explorador com faixa de comandos, miniaturas e busca nas subpastas, além do Executar e do Editor do Registro — tudo sem ligar o motor.</li>
+<li>Navegador próprio na área de trabalho, com abas, favoritos e downloads; Lixeira e desfazer (⌘Z) para os arquivos.</li>
+<li>Área de trabalho na tela toda: "Entrar no Windows" e "Voltar ao Mac" (⇧⌘D), barra de menus e modo Windows, boas-vindas novas.</li>
+<li>Papéis de parede trocáveis, vidro claro/escuro, ícones em três tamanhos e "Este computador" com resumo da máquina, bateria e uso dos discos.</li>
+<li>Motores atualizados: o novo passa à base Mach9 0.8.1, com mtld3d 0.21 e DXMT 0.81 no Intel; o som segue a saída do Mac.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.7/WinApps-2.4.7.dmg" length="561829121" type="application/octet-stream" sparkle:edSignature="UPFDK6zbQ73y8acEsVCLegM55J3aUDLpD6dzfeCVKPzdrHEDC5/q9kMjl0lEkGMRjqlWtHhgWpTR5dk40lJNDQ=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.6</title>
       <pubDate>Sat, 26 Dec 2026 04:55:32 +0000</pubDate>
       <sparkle:version>246</sparkle:version>
