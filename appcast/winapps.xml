@@ -6,6 +6,21 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.13</title>
+      <pubDate>Sun, 27 Dec 2026 16:31:20 +0000</pubDate>
+      <sparkle:version>253</sparkle:version>
+      <sparkle:shortVersionString>2.4.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>O cartão Mac (M:) em Este computador agora mostra quanto do disco é do WinApps (app, atalhos, logs e caches) e quanto são os outros arquivos e apps do Mac.</li>
+<li>Quando os dados pesados do WinApps estão num HD externo, o cartão Mac diz claramente: “WinApps está em Midias, não neste disco: 373,42 GB”, e a parte que fica no Mac aparece separada.</li>
+<li>O cartão Windows (C:) indica quando o ambiente Windows está num volume externo (por exemplo, “Seu ambiente Windows · em Midias (externo)”).</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.13/WinApps-2.4.13.dmg" length="561214133" type="application/octet-stream" sparkle:edSignature="8y+DBRbHjzm+piSQNf9BhV9oK3r+5MTSdrZKAdNb7hMiqqLa+3MBIAZXN/b5lHRK3Wo4jmTWuQFQzlic9XgKAA=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.12</title>
       <pubDate>Sun, 27 Dec 2026 16:17:56 +0000</pubDate>
       <sparkle:version>252</sparkle:version>

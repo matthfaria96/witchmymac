@@ -6,7 +6,7 @@
 window.WITCH_APPS = Object.freeze({
   macdash:      Object.freeze({ repo: 'MacDash',       tag: 'macdash-1.7.0', file: 'MacDash-1.7.0.dmg',      published: true, app: 'MacDash.app' }),
   espelho:      Object.freeze({ repo: 'espelho',       tag: 'v1.4.0',        file: 'Espelho-1.4.0.dmg',      published: true, app: 'Espelho.app' }),
-  winapps:      Object.freeze({ repo: 'witchmymac-release',       tag: 'winapps-v2.4.12',        file: 'WinApps-2.4.12.dmg',      published: true, app: 'WinApps.app' }),
+  winapps:      Object.freeze({ repo: 'witchmymac-release',       tag: 'winapps-v2.4.13',        file: 'WinApps-2.4.13.dmg',      published: true, app: 'WinApps.app' }),
   viewtube:     Object.freeze({ repo: 'viewtube-mac',  tag: 'v2.2.1',        file: 'ViewTube-2.2.1.dmg',     published: true, app: 'ViewTube.app' }),
   garimpalo:    Object.freeze({ repo: 'garimpalo',     tag: 'v0.3.0',        file: 'Garimpalo_0.3.0_universal.dmg', published: true, app: 'Garimpalo.app' }),
   instamac:     Object.freeze({ repo: 'instamac',      tag: 'v1.2.1',        file: 'Instamac-1.2.1.dmg',     published: true, app: 'Instamac.app' }),
