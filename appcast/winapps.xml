@@ -6,6 +6,22 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.14</title>
+      <pubDate>Sun, 27 Dec 2026 16:44:55 +0000</pubDate>
+      <sparkle:version>254</sparkle:version>
+      <sparkle:shortVersionString>2.4.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Novo gerenciador de atalhos do Mac na aba Instalados, seção Mac › Atalhos do Mac: veja os atalhos ativados e desativados, ligue/desligue cada um e use Ativar todos ou Desativar todos.</li>
+<li>Desativar só move o .app para uma pasta de reserva (o programa e os arquivos do Windows continuam instalados); ativar devolve o atalho para Aplicativos no Mac.</li>
+<li>Painel do programa em Instalados mais fluido: abre imediatamente como uma sobreposição à direita, sem empurrar nem recalcular a grade de ícones; a animação agora é só do painel.</li>
+<li>O clique duplo continua funcionando (a sobreposição deixa o segundo clique passar durante o intervalo de clique duplo configurado no macOS) e dois cliques abrem o programa fechando o painel.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.14/WinApps-2.4.14.dmg" length="565291208" type="application/octet-stream" sparkle:edSignature="/MeoC+2kFQ2LjA2Yqv5BB55rfLlAarJmOV/uza2TaFVa48Yu6jylN9+DNXcFfErtEhlra1VW/u5CQG3te3d/BA=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.13</title>
       <pubDate>Sun, 27 Dec 2026 16:31:20 +0000</pubDate>
       <sparkle:version>253</sparkle:version>
