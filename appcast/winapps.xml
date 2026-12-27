@@ -6,6 +6,30 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.24</title>
+      <pubDate>Sun, 27 Dec 2026 21:04:06 +0000</pubDate>
+      <sparkle:version>264</sparkle:version>
+      <sparkle:shortVersionString>2.4.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Iniciar, agora sem mistura:</b> o menu separa “Nesta área de trabalho” (os apps do próprio WinApps, que abrem aqui dentro: Explorador, Navegador, Programas Instalados, Componentes, Configurações, Executar, Monitor de tarefas, Registro) de “Em janelas próprias” (programas e jogos instalados, Prompt de comando, Bloco de notas, Painel de Controle, Compatibilidade, Controllers e Opções da Internet), com contagem e explicação em cada grupo. Todos os aplicativos mostram as duas listas, e a busca também diz onde cada resultado abre. O Bloco de notas entrou nessa lista.</li>
+<li><b>Explorador sem pastas repetidas:</b> a unidade M: deixou de aparecer no Explorador do WinApps e em Este computador. Ela era uma camada de links com os mesmos nomes de pastas do Mac (inclusive “Pasta pessoal (matheusfaria)”) que já aparecem na seção Mac; essa segunda cópia sumiu. O M: continua existindo para abrir e salvar arquivos dentro dos programas do Windows — só não é mais mostrado como outra visão do Mac no nosso Explorador.</li>
+<li><b>Armazenamento fácil de achar:</b> o local dos arquivos pesados agora aparece em Aplicativos › Instalados › Configurações › Ajustes do WinApps, com “Mudar localização…”, “Liberar espaço…” e “Abrir Armazenamento”. Mudar de local abre uma folha com os discos, o espaço livre de cada um e a opção “Outra pasta…”; a mesma folha é usada em Windows › Armazenamento. A confirmação de limpeza agora diz exatamente o que apaga: arquivos temporários e downloads em cache, mantendo programas, jogos, documentos e saves. A linha de caches restantes passou a se chamar “Outros caches”, para não dar a entender que é apagada pelo Liberar espaço.</li>
+<li><b>Ajustes do WinApps no padrão de Atalhos do macOS:</b> cabeçalho, cartões e fileiras iguais aos da tela de atalhos, explicação em cada opção e prévias animadas da barra de título e dos menus — ao ligar ou desligar “Mac Title Bar” ou “Menus na Barra do Mac”, a ilustração muda para mostrar como fica com e sem a opção. Armazenamento, atualizações e resultados de compatibilidade entraram no mesmo desenho.</li>
+<li><b>Prévias da barra de tarefas mais leves:</b> as miniaturas agora são capturadas em resolução adequada à prévia (não mais em Retina inteira), reduzidas para 520 px de largura e guardadas em cache por alguns instantes. O painel de prévia passa a ser reaproveitado em vez de recriado a cada passagem do mouse, e o atraso para abrir subiu de 0,34 s para 0,42 s. Isso corta o pico de CPU/WindowServer ao passar o mouse pelos programas e janelas da barra.</li>
+<li><b>Correção do Iniciar:</b> quando a área de trabalho está aberta na janela “Windows”, o painel do Iniciar não é mais recriado ou escondido pela aba que fica por trás; só a área de trabalho visível controla o menu.</li>
+<li><b>Navegador</b>: cada download agora pergunta pasta e nome dentro do C: do Windows (Downloads, Área de trabalho, Documentos ou navegando pelo C:). Nada é salvo sem confirmar. O ícone de downloads, com contagem, abre a lista de downloads; “Abrir no Mac” virou um botão rotulado e com hover; e há um bloqueador de anúncios/rastreadores ativável/desativável, com recarga automática das abas.</li>
+<li><b>Explorador</b>: as seis pastas de “Este computador” agora são só do Windows — Desktop e Downloads deixam de ser links para o Mac. A lateral Mac ganhou Downloads, Músicas e Vídeos; o M: e o grupo Mac continuam mostrando o Mac. A separação não apaga arquivos: o que estava no Mac continua no Mac.</li>
+<li><b>Janelas</b>: abrir, minimizar, restaurar, maximizar e fechar as janelas internas ganharam animações curtas no estilo do Windows 11, respeitando “Reduzir movimento”. O Iniciar agora é um painel flutuante sempre à frente de qualquer janela.</li>
+<li><b>Barra de tarefas</b>: ao passar o mouse em programas e janelas abertas aparece a prévia, com miniatura real das janelas internas e clique para trazer à frente. Em programas do Windows instalados, usa a captura da janela quando o macOS permite; senão mostra o ícone do programa.</li>
+<li><b>Gerenciador de tarefas nativo</b>: processos deste ambiente Windows com CPU, memória, PID, tempo, linha de comando, arquivos abertos e encerramento com confirmação. Atualização automática a cada 2,5 s (pausável), busca e ordenação. Iniciar, barra de tarefas e busca abrem este monitor; o Task Manager antigo do motor saiu desses atalhos.</li>
+<li><b>Instalados e menu</b>: a lateral ganhou as seções Biblioteca (Todos, Favoritos, Recentes) e Configurações (Atalhos do macOS, Ajustes do WinApps). A tela de Ajustes agora fica dentro da aba Instalados, abaixo dos atalhos. O menu ⋯ perdeu Ajustes e Reparo e ferramentas e reorganizou o restante com ícones.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.24/WinApps-2.4.24.dmg" length="572169877" type="application/octet-stream" sparkle:edSignature="a/WCgIKMWaXRCaiJCZYC7VWxIiAgnTSQ4pGiZC4kDYZsHL8psoBmzUIK5PR4jgL5DzKr9QAuXR+tYSqdRX2/AA=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.23</title>
       <pubDate>Sun, 27 Dec 2026 20:37:15 +0000</pubDate>
       <sparkle:version>263</sparkle:version>
