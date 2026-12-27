@@ -6,6 +6,24 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.21</title>
+      <pubDate>Sun, 27 Dec 2026 20:03:47 +0000</pubDate>
+      <sparkle:version>261</sparkle:version>
+      <sparkle:shortVersionString>2.4.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Navegador</b>: cada download agora pergunta pasta e nome dentro do C: do Windows (Downloads, Área de trabalho, Documentos ou navegando pelo C:). Nada é salvo sem confirmar. O ícone de downloads, com contagem, abre a lista de downloads; “Abrir no Mac” virou um botão rotulado e com hover; e há um bloqueador de anúncios/rastreadores ativável/desativável, com recarga automática das abas.</li>
+<li><b>Explorador</b>: as seis pastas de “Este computador” agora são só do Windows — Desktop e Downloads deixam de ser links para o Mac. A lateral Mac ganhou Downloads, Músicas e Vídeos; o M: e o grupo Mac continuam mostrando o Mac. A separação não apaga arquivos: o que estava no Mac continua no Mac.</li>
+<li><b>Janelas</b>: abrir, minimizar, restaurar, maximizar e fechar as janelas internas ganharam animações curtas no estilo do Windows 11, respeitando “Reduzir movimento”. O Iniciar agora é um painel flutuante sempre à frente de qualquer janela.</li>
+<li><b>Barra de tarefas</b>: ao passar o mouse em programas e janelas abertas aparece a prévia, com miniatura real das janelas internas e clique para trazer à frente. Em programas do Windows instalados, usa a captura da janela quando o macOS permite; senão mostra o ícone do programa.</li>
+<li><b>Gerenciador de tarefas nativo</b>: processos deste ambiente Windows com CPU, memória, PID, tempo, linha de comando, arquivos abertos e encerramento com confirmação. Atualização automática a cada 2,5 s (pausável), busca e ordenação. Iniciar, barra de tarefas e busca abrem este monitor; o Task Manager antigo do motor saiu desses atalhos.</li>
+<li><b>Instalados e menu</b>: a lateral ganhou as seções Biblioteca (Todos, Favoritos, Recentes) e Configurações (Atalhos do macOS, Ajustes do WinApps). A tela de Ajustes agora fica dentro da aba Instalados, abaixo dos atalhos. O menu ⋯ perdeu Ajustes e Reparo e ferramentas e reorganizou o restante com ícones.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.21/WinApps-2.4.21.dmg" length="560345646" type="application/octet-stream" sparkle:edSignature="FYSdSmDVhVlvKzWf8moZbiav1CcGbrxhMJIbMnxxwF1zPnrcOKACd05to5haI1MeAGkyXrz6Nq3xzJEaoG5MDg=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.20</title>
       <pubDate>Sun, 27 Dec 2026 18:57:11 +0000</pubDate>
       <sparkle:version>260</sparkle:version>
