@@ -6,6 +6,22 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.11</title>
+      <pubDate>Sun, 27 Dec 2026 15:41:25 +0000</pubDate>
+      <sparkle:version>251</sparkle:version>
+      <sparkle:shortVersionString>2.4.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Explorador com layout mais próximo do Windows: lateral em árvore com Acesso rápido (pastas fixadas e as comuns), Este computador expandível (pastas, discos e externos) e Mac.</li>
+<li>Em Este computador, uma seção Pastas (Área de Trabalho, Documentos, Downloads, Imagens, Músicas, Vídeos, Área de Trabalho do Windows) antes de Dispositivos e unidades (C:, M:), seguida de Discos externos e Sobre este computador.</li>
+<li>Barra de comandos mais completa: Novo, recortar, copiar, colar, renomear, excluir, selecionar tudo, propriedades, atualizar, classificar, exibir, extrair .zip e um menu “Mais” com todas as ações; em Este computador, Armazenamento e atualizar.</li>
+<li>Campo de busca com ícone e, na lista de detalhes, agrupamento em Pastas (n) e Arquivos (n) — as pastas sempre primeiro.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.11/WinApps-2.4.11.dmg" length="556803321" type="application/octet-stream" sparkle:edSignature="O4mHb/mX9afpxDNsgf2WTutldFrgZyqeBGQy1ecVeQUM/FkfNLpiJLrvRCH8du2lwhdHM3mJA5o2Biz8L0sgAA=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.10</title>
       <pubDate>Sun, 27 Dec 2026 15:25:31 +0000</pubDate>
       <sparkle:version>250</sparkle:version>
