@@ -6,6 +6,20 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.16</title>
+      <pubDate>Sun, 27 Dec 2026 17:31:28 +0000</pubDate>
+      <sparkle:version>256</sparkle:version>
+      <sparkle:shortVersionString>2.4.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>O Mac (M:) em Este computador voltou a mostrar as pastas do Mac (Mesa, Documentos, Downloads, Imagens, Música, Filmes, Pasta pessoal e iCloud Drive).</li>
+<li>Corrigido o motivo de aparecer vazio: a unidade abria pelo link simbólico `dosdevices/m:` (com “:” no fim), que o leitor de pastas não conseguia listar; agora abre pelo caminho real da pasta do Mac.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.16/WinApps-2.4.16.dmg" length="562660607" type="application/octet-stream" sparkle:edSignature="PLepYElQ31uIqmetM/fLVqQArYQWhxZOA9RWXjdjwrnj5yxOSW0xSqsWK48g8uAJzpX8zr3/8evOjfTuKm9PCw=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.15</title>
       <pubDate>Sun, 27 Dec 2026 17:16:44 +0000</pubDate>
       <sparkle:version>255</sparkle:version>
