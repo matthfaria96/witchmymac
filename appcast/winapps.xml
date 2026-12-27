@@ -6,6 +6,22 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.9</title>
+      <pubDate>Sun, 27 Dec 2026 15:14:01 +0000</pubDate>
+      <sparkle:version>249</sparkle:version>
+      <sparkle:shortVersionString>2.4.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Janelas da área de trabalho (Explorador, Configurações/Armazenamento, Navegador e outras) voltam a fechar, minimizar e maximizar: a área de arrastar da barra de título engolia os cliques dos botões e das abas.</li>
+<li>Muito mais feedback ao passar o mouse: ícones da área de trabalho, barra de tarefas, Iniciar, menus, Explorador (linhas, lateral, cabeçalhos e discos), comandos e abas ficam realçados.</li>
+<li>Menus de botão direito com submenus como no Windows: ao parar o mouse numa opção com seta, o submenu abre ao lado e o menu principal continua aberto; clicar na opção também abre.</li>
+<li>Navegador: páginas presas na verificação de segurança (Cloudflare/Turnstile ou similar) são recarregadas automaticamente com a identidade nativa do Safari/WebKit, que passa; nos sites normais continua valendo a identidade de Edge no Windows, para oferecerem instaladores .exe.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.9/WinApps-2.4.9.dmg" length="559937828" type="application/octet-stream" sparkle:edSignature="7H2cBFPi32d2aj5QF+BkHGGTC1ck1NmH3ySLCYYqpyr2WK2UUp5aQnvnkvgWn3r4v3A4yW4tRoeTJvoh05axDg=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.8</title>
       <pubDate>Sun, 27 Dec 2026 07:53:33 +0000</pubDate>
       <sparkle:version>248</sparkle:version>
