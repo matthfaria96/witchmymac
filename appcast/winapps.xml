@@ -6,6 +6,23 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.20</title>
+      <pubDate>Sun, 27 Dec 2026 18:57:11 +0000</pubDate>
+      <sparkle:version>260</sparkle:version>
+      <sparkle:shortVersionString>2.4.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Nova página <b>Componentes e DLLs</b> nas Configurações do Windows, no Iniciar e no menu do “Este computador”: estrutura real do C: (Windows, System32, SysWOW64, Fonts, drivers, Program Files, Users) com contagens ao vivo e atalhos para abrir cada pasta no Explorador.</li>
+<li>Inventário de componentes: Visual C++, DirectX, .NET, WebView2, XNA, OpenAL e extras, com o que está instalado e o que falta — e instalação por componente. O status agora considera também o registro do Windows e as DLLs: Visual C++ 2005/2012, d3dcompiler_43 e PhysX que programas instalaram por fora aparecem como presentes (8 de 15 extras, em vez de 4). “Instalar o que falta” instala só os que realmente não têm evidência.</li>
+<li>Biblioteca de DLLs pesquisável em System32 e SysWOW64 (1.424 DLLs neste ambiente), presença das 38 DLLs críticas, abertura da pasta no Explorador e <b>Substituir…</b> com backup automático na mesma pasta. Os backups de DLL aparecem na própria página e podem ser restaurados.</li>
+<li>Drivers (22 arquivos em System32\drivers; os drivers de dispositivo do Windows não rodam no WinApps — dispositivos são tratados pelo Mac), fontes (92: adicionar, listar, remover) e log de componentes no mesmo lugar, com abertura das pastas.</li>
+<li>Hover animado em toda a interface: lateral das Configurações e da aba Windows, linhas, cartões, abas, botões, menus e listas agora respondem ao ponteiro com transições suaves. O antigo “Reinstalar” dos componentes, que não reinstalava, saiu do ar.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.20/WinApps-2.4.20.dmg" length="559347251" type="application/octet-stream" sparkle:edSignature="Wj6PFVNbO3CkCvxvYe43OTFn8t1i/awlz8LnGklOZYoNZ61z0Jhbv1ghVH2oWpLPiMluICtR+OO6RyXbSu1lAg=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.19</title>
       <pubDate>Sun, 27 Dec 2026 18:45:08 +0000</pubDate>
       <sparkle:version>259</sparkle:version>
