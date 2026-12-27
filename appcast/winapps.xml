@@ -6,6 +6,21 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.17</title>
+      <pubDate>Sun, 27 Dec 2026 17:46:58 +0000</pubDate>
+      <sparkle:version>257</sparkle:version>
+      <sparkle:shortVersionString>2.4.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Pastas do Mac (Mesa, Documentos, Downloads, Imagens, Música, Filmes, iCloud) que o macOS bloqueia por privacidade agora mostram um aviso claro de permissão em vez de aparecer vazias — tanto no Explorador da área de trabalho quanto em Arquivos.</li>
+<li>O aviso oferece Permitir acesso… (o WinApps re-dispara os pedidos de Arquivos e Pastas do macOS), Abrir Ajustes do Sistema (Acesso Total ao Disco), Abrir no Finder e Tentar novamente.</li>
+<li>O app agora declara no Info.plist as descrições de privacidade de Mesa, Documentos, Downloads, discos externos, Imagens e Música, para o macOS mostrar o motivo do pedido.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.17/WinApps-2.4.17.dmg" length="561717779" type="application/octet-stream" sparkle:edSignature="7tJ7BIAvBznybz4b0NOIryQn5dtDHkl7QuMFHGUuBzCSbh0MC7HYCd53jhSqWKFlALnZhbMEc55sqRcg4rOGAw=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.16</title>
       <pubDate>Sun, 27 Dec 2026 17:31:28 +0000</pubDate>
       <sparkle:version>256</sparkle:version>
