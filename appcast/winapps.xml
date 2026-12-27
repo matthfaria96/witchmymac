@@ -6,6 +6,21 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.10</title>
+      <pubDate>Sun, 27 Dec 2026 15:25:31 +0000</pubDate>
+      <sparkle:version>250</sparkle:version>
+      <sparkle:shortVersionString>2.4.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Este computador agora mostra os discos externos do Mac (HDs, SSDs, cartões e imagens montadas), numa seção “Discos externos” abaixo de Windows (C:) e Mac (M:).</li>
+<li>Cada disco externo aparece numa linha mais baixa, com nome, espaço livre/total, barra de uso e porcentagem; um clique seleciona, dois abrem no Explorador.</li>
+<li>Também abre em nova janela ou no Finder pelo botão direito, aceita arquivos arrastados e a lista se atualiza ao conectar/desconectar um disco.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.10/WinApps-2.4.10.dmg" length="563694435" type="application/octet-stream" sparkle:edSignature="sj4RuyptuHpsxWULsWRUEao/AJ5bOJ5WebP56yifkXqW7bo56N5Vz57o2r04ynqpIxtrpgxKLUqbVX+S95rGDA=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.9</title>
       <pubDate>Sun, 27 Dec 2026 15:14:01 +0000</pubDate>
       <sparkle:version>249</sparkle:version>
