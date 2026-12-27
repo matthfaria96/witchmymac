@@ -6,6 +6,21 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.18</title>
+      <pubDate>Sun, 27 Dec 2026 18:16:27 +0000</pubDate>
+      <sparkle:version>258</sparkle:version>
+      <sparkle:shortVersionString>2.4.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Mac (M:) agora abre Mesa, Documentos, Downloads, Imagens, Música, Filmes, Pasta pessoal e iCloud Drive exatamente como o grupo Mac da lateral: o Explorador resolve os links simbólicos antes de listar (o FileManager não lista um link simbólico diretamente). Vale também para a página Arquivos.</li>
+<li>As janelas internas da área de trabalho (Explorador, Configurações, Registro, Executar, navegador, Propriedades…) agora ficam presas dentro da área de trabalho do Windows, tanto na aba quanto na janela expandida: são janelas-filhas, mudam com o tamanho/modo da área, maximizam preenchendo o espaço disponível, minimizam para a barra de tarefas do Windows e somem/junto quando a área de trabalho não está visível. Programas instalados do Windows continuam abrindo em janelas externas próprias.</li>
+<li>Navegador: removido o User-Agent falso de Edge/Windows e a troca de UA no meio da sessão. O WKWebView agora usa o UA nativo do Safari/WebKit de forma consistente, que é o que o Cloudflare/Turnstile exige para os desafios passarem.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.18/WinApps-2.4.18.dmg" length="560613499" type="application/octet-stream" sparkle:edSignature="a9q8MQ76qy7IgMTVk/1nw5zvu3vew2gxnxWUcIl3dbLoSUe3HPRWJQOUNDfqo7+6XQyEaBBw3kC3SpEyOfsRAw=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.17</title>
       <pubDate>Sun, 27 Dec 2026 17:46:58 +0000</pubDate>
       <sparkle:version>257</sparkle:version>
