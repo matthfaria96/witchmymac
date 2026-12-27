@@ -6,6 +6,23 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.19</title>
+      <pubDate>Sun, 27 Dec 2026 18:45:08 +0000</pubDate>
+      <sparkle:version>259</sparkle:version>
+      <sparkle:shortVersionString>2.4.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Nova página <b>Componentes e DLLs</b> nas Configurações do Windows, no Iniciar e no menu do “Este computador”: mostra a estrutura real do C: (Windows, System32, SysWOW64, Fonts, drivers, Program Files, Users) com contagens ao vivo e atalhos para abrir cada pasta no Explorador.</li>
+<li>Inventário de componentes: Visual C++, DirectX, .NET, WebView2, XNA, OpenAL e extras, com o que está instalado e o que falta — e botão de instalar por componente. Os runtimes registrados no Windows podem ser conferidos em detalhe.</li>
+<li>Biblioteca de DLLs pesquisável em System32 e SysWOW64, com presença das DLLs críticas, abertura da pasta no Explorador e <b>Substituir…</b> com backup automático da DLL original. Os backups aparecem na própria página e podem ser restaurados. Drivers, fontes (adicionar, listar, remover) e logs ficam no mesmo lugar.</li>
+<li>Animações de hover em toda a interface: lateral das Configurações, linhas, cartões, abas, botões, menus e listas agora respondem ao ponteiro com transições suaves.</li>
+<li>“Reinstalar” enganoso dos componentes saiu; no lugar, instalar os que faltam por componente ou abrir a página de inventário. O diagnóstico do ambiente mostra o que existe de fato antes de mexer em qualquer coisa.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.19/WinApps-2.4.19.dmg" length="559846337" type="application/octet-stream" sparkle:edSignature="QCfIoqO5l1hjK2bnOTkTrgm5wraNi5GZQ6JGpysGzt1iUAvew2Wk2XYVedbPDVIHRnPJ30nF+FQs2W0o+72rBw=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.18</title>
       <pubDate>Sun, 27 Dec 2026 18:16:27 +0000</pubDate>
       <sparkle:version>258</sparkle:version>
