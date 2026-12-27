@@ -6,6 +6,23 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.15</title>
+      <pubDate>Sun, 27 Dec 2026 17:16:44 +0000</pubDate>
+      <sparkle:version>255</sparkle:version>
+      <sparkle:shortVersionString>2.4.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Explorador mais limpo: saiu a pasta “Mesa” duplicada (fica só a Área de trabalho do Windows, que é a mesma do desktop). A lateral perdeu AppData, Program Files, discos C:/Mac, Midias e Discos externos; o grupo Mac ficou com Home, Mesa, Documentos, Imagens e iCloud, e os discos externos continuam em Este computador.</li>
+<li>O cartão Mac (M:) e a página Armazenamento agora explicam: neste Mac ficam só o app, atalhos, logs e caches; o motor, o Windows, os programas e os jogos ficam no HD externo (Midias).</li>
+<li>Os botões de minimizar, maximizar e fechar agora são botões AppKit postos diretamente sobre a janela, fora do layout do SwiftUI — o X fecha Configurações e as demais janelas de primeira.</li>
+<li>Abrir qualquer coisa pela área de trabalho contraída não expande mais a tela. “Entrar no Windows” abre uma janela normal, com barra de título, minimizar, maximizar e fechar; os apps do Mac não são mais escondidos.</li>
+<li>“Programas Instalados” agora usa o mesmo ícone (apps) e nome na barra de tarefas, no Iniciar e na área de trabalho; “Baixar programas” redundante saiu.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.15/WinApps-2.4.15.dmg" length="559184905" type="application/octet-stream" sparkle:edSignature="nu6ztwebXwERC3h7xfJ9gajT83WWwcfANJTb1PWrUY5dqqXaOeZ1azx92c08XDzbE7t5RJHbH1whtF3LNuWPAQ=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.14</title>
       <pubDate>Sun, 27 Dec 2026 16:44:55 +0000</pubDate>
       <sparkle:version>254</sparkle:version>
