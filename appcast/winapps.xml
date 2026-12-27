@@ -6,6 +6,23 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.12</title>
+      <pubDate>Sun, 27 Dec 2026 16:17:56 +0000</pubDate>
+      <sparkle:version>252</sparkle:version>
+      <sparkle:shortVersionString>2.4.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Lateral do Explorador de volta aos itens úteis (sem o Acesso rápido que repetia pastas): Este computador em árvore com Área de Trabalho do Windows, Downloads, Documentos, Imagens, Músicas, Vídeos, AppData, Program Files, discos e externos; depois Fixados e Mac. O realce duplicado ao passar o mouse sumiu junto com a repetição.</li>
+<li>A barra de comandos completa (Novo, recortar, copiar, colar, renomear, excluir, selecionar tudo, propriedades, atualizar, classificar, exibir, mais) agora aparece também em Este computador, com as ações que não se aplicam desabilitadas. O seletor duplicado de lista/grade ao lado da busca foi removido; “Exibir” concentra Cartões/Lista e tamanhos/Detalhes.</li>
+<li>Botões de fechar, minimizar e maximizar das janelas da área de trabalho agora são controles AppKit de verdade, que aceitam o primeiro clique mesmo com a janela inativa — o X volta a fechar Configurações e as demais janelas diretamente.</li>
+<li>Atalhos .lnk deixados pelos instaladores não aparecem mais como ícones na área de trabalho (continuam na pasta Mesa pública).</li>
+<li>A página redundante Configurações › Programas foi removida; Programas Instalados passa a ser a janela única, com instalar/abrir arquivo e também a lista dos outros programas instalados no Windows (abrir, arquivos, opções e desinstalar).</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.12/WinApps-2.4.12.dmg" length="560913960" type="application/octet-stream" sparkle:edSignature="qFonQvJ1kACEwrcQ63IygzNOId2mQQiQaibIlwxZgvLWK7HPiiN8jCYKXz5XYDwtugAml7GbIHxQ+MCpC0rCAg=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.11</title>
       <pubDate>Sun, 27 Dec 2026 15:41:25 +0000</pubDate>
       <sparkle:version>251</sparkle:version>
