@@ -6,6 +6,21 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.38</title>
+      <pubDate>Tue, 29 Dec 2026 19:00:33 +0000</pubDate>
+      <sparkle:version>278</sparkle:version>
+      <sparkle:shortVersionString>2.4.38</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Aquecimento do Windows começa mais cedo:</b> o WinApps não espera mais as verificações de jogos e os ícones para deixar o motor pronto. Essas leituras continuam em paralelo, depois que as tarefas que podem mexer no motor terminam.</li>
+<li><b>Sem rechecar o motor Intel a cada abertura:</b> a conferência dos 1.584 módulos do pacote antigo fica guardada até o motor mudar e é refeita uma vez por semana. Em HD externo, essa conferência podia levar vários segundos a cada abertura.</li>
+<li><b>Primeira abertura depois de atualizar o motor:</b> a conferência e a aplicação das correções continuam acontecendo uma vez; as aberturas seguintes usam a marca.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.38/WinApps-2.4.38.dmg" length="640770348" type="application/octet-stream" sparkle:edSignature="B6JZvRNGtlfwRNvL23biALYFIUu7mFaQGqcSs9WoEUMUzhmHdXep6Cb6EZ73BBJiH1sFt9tlEHI5yvPJxtZZBg=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.37</title>
       <pubDate>Tue, 29 Dec 2026 17:56:40 +0000</pubDate>
       <sparkle:version>277</sparkle:version>
