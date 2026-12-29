@@ -6,6 +6,21 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.36</title>
+      <pubDate>Tue, 29 Dec 2026 17:32:47 +0000</pubDate>
+      <sparkle:version>276</sparkle:version>
+      <sparkle:shortVersionString>2.4.36</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Dispositivos em seções:</b> Controles, Som, Teclado e mouse e Unidades ficam empilhados na mesma página, sem abas. Vale na aba Windows e na janela da área de trabalho. O ícone de Dispositivos agora é um teclado com mouse.</li>
+<li><b>Programas Instalados em seções:</b> Instalados, Baixar e Tipos de arquivo ficam na mesma página, um embaixo do outro, sem abas.</li>
+<li><b>Gerenciador de Tarefas mais limpo:</b> filtro, ordenação, tempo real, atualização e o resumo saíram de cima da lista e foram para o painel da direita. Em janela estreita os textos encurtam com “…” em vez de quebrar o layout.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.36/WinApps-2.4.36.dmg" length="641306579" type="application/octet-stream" sparkle:edSignature="SVC20+IE+/N51K3zQjRner6rTYHe3J9cnmGMgGniSizvDlATL2vmZ9rR0d1dEwkixjAFdkm1CDe8Pxncb6yVAw=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.35</title>
       <pubDate>Tue, 29 Dec 2026 16:50:08 +0000</pubDate>
       <sparkle:version>275</sparkle:version>
