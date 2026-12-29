@@ -6,6 +6,20 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.37</title>
+      <pubDate>Tue, 29 Dec 2026 17:56:40 +0000</pubDate>
+      <sparkle:version>277</sparkle:version>
+      <sparkle:shortVersionString>2.4.37</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Programas já instalados com o ícone novo:</b> a Steam e os atalhos antigos recebem o desenho com o fundo na cor da logo, nítido em todos os tamanhos. A aba Instalados usa esse desenho direto, sem a moldura branca que o macOS acrescenta ao ícone do sistema — agora ele fica igual ao dos Recomendados. Vale para a grade, o painel do programa, a área de trabalho, o Iniciar e os demais lugares que mostram o ícone do programa.</li>
+<li><b>Atalhos em HD externo:</b> os ícones deles também são atualizados. Na próxima vez que abrir um desses programas, o macOS pode pedir acesso ao disco externo de novo; é só clicar em Permitir. O WinApps avisa na tela quando isso acontece.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.37/WinApps-2.4.37.dmg" length="639524543" type="application/octet-stream" sparkle:edSignature="I5b9BOJG4klAiT0vfIMYPmWievpN21JcGYW1ZjA0uz5hLTQ6Hge36GIrsb7bHw/5UjO0TcRLTQnqPLSTi0IrBA=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.36</title>
       <pubDate>Tue, 29 Dec 2026 17:32:47 +0000</pubDate>
       <sparkle:version>276</sparkle:version>
