@@ -6,6 +6,54 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.33</title>
+      <pubDate>Tue, 29 Dec 2026 01:06:39 +0000</pubDate>
+      <sparkle:version>273</sparkle:version>
+      <sparkle:shortVersionString>2.4.33</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Correções do motor nos dois motores:</b> o contador de FPS com painel de desempenho, o ícone próprio no Dock e o reconhecimento de imagens de disco como leitor de CD/DVD foram recompilados para o motor nativo (Apple silicon, sem Rosetta) e para o motor Intel (Rosetta).</li>
+<li><b>Bloqueador de anúncios novo no navegador.</b> Usa as listas EasyList, EasyPrivacy e a lista em português, atualizadas sozinhas, e também trata os anúncios dos vídeos do YouTube. O escudo na barra liga e desliga em todos os sites ou só no que está aberto.</li>
+<li><b>Iniciar grande refeito.</b> Seus programas com ícones grandes de um lado; os do WinApps e do Windows em dois cartões do outro. O Iniciar pequeno continua igual.</li>
+<li><b>Programas novos na área de trabalho:</b> Bloco de Notas, Calculadora com histórico e Captura de tela, além do atalho do Armazenamento. Abrem na hora.</li>
+<li><b>Painel do programa mais simples:</b> Abrir, Favoritar e Pasta em destaque; fabricante, versão, último uso, tempo de uso e tamanho à vista; o resto fica recolhido.</li>
+<li><b>Jogo abrindo em janela?</b> Nos jogos feitos em Unity e Unreal, o painel mostra <b>Usar tela cheia</b>.</li>
+<li><b>Steam de Windows:</b> cliques repetidos em Jogar não abrem mais várias cópias, e o mesmo jogo não ganha dois atalhos.</li>
+<li><b>Steam do Mac:</b> ao abrir um jogo de Windows, aparece “Abrindo o jogo…” e, se algo falhar, o motivo. Para ligar a extensão, basta dar a permissão nos Ajustes: o WinApps termina sozinho e oferece reabrir a Steam.</li>
+<li><b>Jogos que só rodam bem num dos motores</b> (como Team Sonic Racing) mostram um botão para trocar, em Não funciona bem?.</li>
+<li><b>Topo das telas padronizado</b> e boas-vindas atualizadas, com a Steam do Mac e as novidades.</li>
+<li><b>Tela cheia corrigida.</b> A área de trabalho usa a própria janela do WinApps: não abre outra, não entra sozinha e sai na hora.</li>
+<li><b>Programas abrem mais cedo, todos eles.</b> Aberto qualquer programa, pelo Dock, pelo Finder ou pela Steam, o Windows continua pronto para o próximo. Com o WinApps aberto, ele fica pronto antes do primeiro. Em “Deixar o Windows pronto em segundo plano”, isso vale o dia todo.</li>
+<li><b>Um Windows só.</b> A Steam agora usa o mesmo Windows dos outros programas: menos memória, menos disco, e um programa enxerga o outro. Quem já tem dois pode juntá-los na aba Windows.</li>
+<li><b>Liberar espaço funciona como deveria:</b> apaga também os instaladores já usados, mostra quanto liberou e atualiza o número na hora. A Lixeira ganhou um cartão no Armazenamento.</li>
+<li><b>WinApps mais leve ao abrir:</b> não relê mais todos os programas nem mede o disco a cada abertura.</li>
+<li><b>Navegador completo:</b> histórico, buscar na página, zoom, imprimir, reabrir guias, sugestões no endereço, ícones dos sites, atalhos do teclado e downloads que continuam de onde pararam.</li>
+<li><b>Senhas salvas, câmera e microfone</b> no navegador e, no macOS 15.4 ou mais novo, extensões.</li>
+<li><b>Guias</b> no Explorador e no Bloco de Notas, que agora também imprime e abre arquivos grandes.</li>
+<li><b>Paint</b> na área de trabalho, com camadas, seleção, preenchimento e conta-gotas.</li>
+<li><b>Calculadora</b> científica, de programador e conversor de medidas. <b>Captura</b> também grava vídeo.</li>
+<li><b>Gerenciador de Tarefas</b> com gráficos de desempenho e os programas que iniciam com o Windows.</li>
+<li><b>Boas-vindas mais simples:</b> tudo numa tela só, com o disco já escolhido, as etapas da instalação e demonstrações animadas.</li>
+<li><b>Telas certas em qualquer tamanho de janela:</b> guias, listas e botões se ajustam em vez de cortar.</li>
+<li><b>Painel de Controle novo.</b> Tudo num lugar só, com busca: programas, aparência, unidades, proxy e controles de jogo. Também som, teclado (⌘ e ⌥), serviços, variáveis, certificados, que programa abre cada arquivo e jogos antigos presos numa janela. As janelas antigas do Windows saíram do Iniciar.</li>
+<li><b>Prompt de Comando</b> dentro da área de trabalho, com copiar e colar, cores e acentos. Arquivos .bat abrem nele.</li>
+<li><b>Teste de controles:</b> mostra na hora cada botão, analógico e gatilho, a bateria e a vibração.</li>
+<li><b>Compatibilidade por programa:</b> escolha a versão do Windows e as DLLs que só ele usa.</li>
+<li><b>Dock mais limpo:</b> programas do Windows sem ícone próprio não aparecem mais como quadrados vazios.</li>
+<li><b>Arquivos .7z, .rar e .iso</b> abrem direto, sem instalar nada.</li>
+<li><b>CDs e jogos de vários discos:</b> abra a imagem (.iso, .cue, .mdf, .nrg) e instale. Quando o instalador pedir o disco 2, um botão o coloca, e jogo antigo que pede o CD para abrir já o encontra.</li>
+<li><b>Cópias do Windows:</b> guarde tudo como está, com programas e progresso, e volte quando quiser. Também dá para começar do zero sem perder os documentos.</li>
+<li><b>Idioma por programa</b>, para jogos japoneses, chineses ou russos com letras embaralhadas.</li>
+<li><b>Mais componentes</b> para instalar, com busca.</li>
+<li><b>FPS e desempenho</b> com um clique, no alto do painel de cada jogo ou programa: FPS à esquerda e, à direita, GPU, tempo de cada quadro, memória e gráfico. Nos dois motores.</li>
+<li><b>Mover para Jogos ou para Programas</b> com o botão direito, quando algo aparecer no lugar errado.</li>
+<li><b>Acabamento em todas as telas:</b> realces, cores e textos iguais em todo lugar, menus que andam pelas setas do teclado e respeito a Reduzir movimento.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.33/WinApps-2.4.33.dmg" length="633614492" type="application/octet-stream" sparkle:edSignature="g9itSvBGHFfLzGNc1/PjGKxxds17LOM6XXZWLqugWtN9y/ewHwBrnpJmLgTNl57EOsbGhGfAO4XMY6L46K8CCg=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.32</title>
       <pubDate>Mon, 28 Dec 2026 15:04:07 +0000</pubDate>
       <sparkle:version>272</sparkle:version>
