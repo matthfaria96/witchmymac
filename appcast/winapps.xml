@@ -6,6 +6,27 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.34</title>
+      <pubDate>Tue, 29 Dec 2026 05:02:03 +0000</pubDate>
+      <sparkle:version>274</sparkle:version>
+      <sparkle:shortVersionString>2.4.34</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>WordPad novo.</b> Textos com letra, cor, listas e tabelas, numa folha branca. Abre e salva .rtf, .docx, .odt, .doc e .txt, sem ligar o Windows por trás.</li>
+<li><b>Desempenho num lugar só.</b> Clique num jogo para ver o FPS, limitar os quadros, ligar o MetalFX e, em jogos Direct3D 12 no Apple silicon, desligar o ray tracing, com dicas do que mudar no próprio jogo.</li>
+<li><b>Área de trabalho mais completa.</b> Janelas lado a lado, Abrir com… no botão direito, fontes instaladas com dois cliques, pastas de rede e muito mais nomes no Executar.</li>
+<li><b>Nada abre sozinho.</b> Programas que se colocam para abrir junto com o Windows, como a Steam, ficam desligados. Você liga só os que quiser, no Gerenciador de Tarefas.</li>
+<li><b>Quando o Mac liga:</b> um lugar só, em Ajustes do WinApps, para escolher os programas que abrem com o Mac e deixar o Windows pronto em segundo plano.</li>
+<li><b>Painel de Controle:</b> cada item agora abre ali dentro, com botão <b>Voltar</b>, e os links internos seguem o mesmo caminho. Na aba, o que já está na lateral não se repete; na área de trabalho, o Painel mantém todos os itens.</li>
+<li><b>Configurações só do WinApps:</b> na área de trabalho, Configurações agora abre os Ajustes do WinApps, com o que é do app (barras e menus, início com o Mac, licença, atalhos, atualizações e relatórios). As páginas do Windows ficam no Painel de Controle, e o Armazenamento num lugar só.</li>
+<li><b>Monitor de Tarefas e Prompt:</b> a barra do Monitor se adapta ao tamanho da janela e o Prompt fecha ao Voltar sem deixar processos abertos.</li>
+<li><b>Telas alinhadas:</b> Plataformas, Atalhos do macOS e Compatibilidade com margens e largura certas, e o nome da janela não se mistura mais com o conteúdo ao rolar.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.34/WinApps-2.4.34.dmg" length="636899900" type="application/octet-stream" sparkle:edSignature="UJGD2MxKBAeDzIbyp/mMhQ4U0hmsN3o3/SQfPNZ7UJRopCzuI9KayG88h3QYy0SsDugbj94H/MoK2l6MijDkCQ=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.33</title>
       <pubDate>Tue, 29 Dec 2026 01:06:39 +0000</pubDate>
       <sparkle:version>273</sparkle:version>
