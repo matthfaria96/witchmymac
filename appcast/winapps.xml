@@ -6,6 +6,28 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.35</title>
+      <pubDate>Tue, 29 Dec 2026 16:50:08 +0000</pubDate>
+      <sparkle:version>275</sparkle:version>
+      <sparkle:shortVersionString>2.4.35</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Ícones com a cor de cada logo.</b> Saiu o fundo branco: Steam, Epic, Power BI, os recomendados, a lista de Compatibilidade e todo programa que você instalar ganham o formato dos ícones do Mac com um fundo na cor da própria logo.</li>
+<li><b>Painel de Controle mais simples.</b> Nove itens em vez de 22, cada um com tudo do assunto dele, em guias. Cabe na janela sem rolar, e é igual na aba Windows e na área de trabalho.</li>
+<li><b>Compatibilidade junto dos programas.</b> Agora fica em Instalados: a lista do que funciona e o ajuste de cada programa na mesma tela.</li>
+<li><b>Componentes e DLLs mais diretos:</b> o resumo do que falta ou está instalado fica no alto, e as listas de DLLs (todas ou em uso) e os ajustes ficam na mesma tela. As listas longas e os detalhes técnicos ficam recolhidos.</li>
+<li><b>Menu da aba Windows</b> mais curto (Arquivos, Armazenamento e Painel de Controle), com explicação e ícones iguais aos de Instalados.</li>
+<li><b>Aba Windows mais limpa:</b> Arquivos, Armazenamento e Painel de Controle ficam juntos em “Utilitários”, sem repetir subtítulos.</li>
+<li><b>WinApps pronto desde o início:</b> na primeira configuração, ele já vem ligado com o Mac e fica no ícone da barra de menus, para o Windows abrir mais rápido. O onboarding avisa o custo: cerca de 190 MB de memória no total com a janela fechada, quase nenhuma CPU e a GPU ociosa parado. Dá para desligar no interruptor ou na barra.</li>
+<li><b>Paint:</b> arraste os cantos para mudar o tamanho da página ou de um pedaço. Também: tamanho exato, texto escrito direto na página, novas formas, girar, cortar, imprimir e salvar em mais formatos.</li>
+<li><b>WordPad:</b> corrigido o texto que não aparecia ao digitar.</li>
+<li><b>Área de trabalho sem repetição:</b> os Programas Instalados ficam no Painel de Controle, o Iniciar mostra só o que se usa no dia a dia e os Ajustes ocupam menos espaço.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.35/WinApps-2.4.35.dmg" length="637536971" type="application/octet-stream" sparkle:edSignature="eWOwdXigJkEbRU4rxjbscHIbbmlzidv3A7339gQCNGyLIrKYqH0ikQquPkeVh2zmpHdECt/B1MN8MoyI5CVsBQ=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.34</title>
       <pubDate>Tue, 29 Dec 2026 05:02:03 +0000</pubDate>
       <sparkle:version>274</sparkle:version>
