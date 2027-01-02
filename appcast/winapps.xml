@@ -6,6 +6,49 @@
     <description>Atualizações do WinApps</description>
     <language>pt-BR</language>
     <item>
+      <title>WinApps 2.4.40</title>
+      <pubDate>Sat, 02 Jan 2027 13:18:37 +0000</pubDate>
+      <sparkle:version>280</sparkle:version>
+      <sparkle:shortVersionString>2.4.40</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li><b>Mais jogos abrem no chip da Apple:</b> ELDEN RING no modo offline, MECCHA CHAMELEON com o online, Naruto Shippuden: Ultimate Ninja Storm 4, Metro 2033, Sonic Generations, Street Fighter X Tekken, Just Cause 2, Counter-Strike: Source, Trine 3, Nine Parchments, Pumpkin Jack, Guacamelee!, Enclave, Metal Slug e Mini Ninjas.</li>
+<li><b>Jogos de DirectX 9 mais estáveis:</b> o motor gráfico deles foi atualizado, e os shaders guardados ficam fora da pasta do jogo, então verificar os arquivos pela Steam não os apaga.</li>
+<li><b>Vídeos dos jogos e programas muito mais rápidos:</b> 5 segundos de vídeo em 1080p agora ficam prontos em menos de um segundo (antes levavam mais de 40).</li>
+<li><b>Jogos de DirectX 12 num HD externo:</b> quando os programas ficam em outro disco, o jogo guarda o que já preparou e abre mais rápido da segunda vez em diante.</li>
+<li><b>Programas que voltaram a abrir:</b> Epic Games, GOG Galaxy, Battle.net, Dead Cells, VSCodium, PeaZip e SumatraPDF.</li>
+<li><b>Jogos da Steam com proteção antiga:</b> quando a Steam de Windows precisa de um contrato, de um código do produto ou de um novo login, o WinApps avisa na hora e abre a Steam de Windows para você resolver, em vez de ficar esperando em silêncio.</li>
+<li><b>Steam do Mac:</b> o botão Jogar abre o executável certo de cada jogo, e o atalho ganha o nome do jogo. Ao desinstalar, o atalho sai sozinho, e a Steam sabe que o jogo fechou logo que ele fecha.</li>
+<li><b>Compatibilidade mais clara:</b> o X vermelho fica só para o que não abre. Jogo que abre e roda, mas sem o online, aparece em amarelo, com o que funciona e o que não funciona.</li>
+<li><b>Menos processador gasto à toa:</b> partes do Windows que sobravam abertas depois de um programa fechar agora saem sozinhas.</li>
+<li><b>Motor mais rápido e estável no chip da Apple:</b> a tradução dos programas ficou mais rápida, e a rede, a instalação de programas e o OpenGL receberam correções.</li>
+<li><b>Mac com chip da Apple: agora é preciso ter o macOS 27 ou mais novo.</b> Vale para todos, do M1 ao mais novo, e para o MacBook Neo, e todos aceitam a atualização, em Ajustes do Sistema › Geral › Atualização de Software. Enquanto o Mac não estiver nele, esta versão não abre programas; depois de atualizar, ela continua de onde parou, com seus programas e arquivos guardados.</li>
+<li><b>Um motor para cada Mac:</b> não há mais motor para escolher. O chip da Apple usa o que foi feito para ele, e os Macs Intel, o deles (com macOS 15 ou mais novo; jogos de DirectX 12 não abrem neles).</li>
+<li><b>Abrir um .exe não fecha mais o WinApps:</b> dois cliques num arquivo do Windows podiam derrubar o app na hora de mostrar a janela do arquivo.</li>
+<li><b>WinApps Office, novo:</b> crie, abra e edite documentos do Word, planilhas do Excel e apresentações do PowerPoint na área de trabalho do Windows, numa janela só, com guias e faixa de opções. Arquivos .csv, como o extrato do banco, abrem como planilha; os com macro e os modelos também abrem, e as macros ficam guardadas. Funciona sem internet e ocupa cerca de 20 MB.</li>
+<li><b>WordPad refeito:</b> o texto começa no lugar certo e os alinhamentos funcionam. Ganhou folha com tamanho de papel e margens, imagens, listas que continuam sozinhas, zoom e impressão correta.</li>
+<li><b>Teclado do Windows na área de trabalho:</b> Ctrl+C, Ctrl+V, Ctrl+Z, Home, End e os outros atalhos funcionam nas janelas dela. A Calculadora ganhou memória e as teclas do Windows 11.</li>
+<li><b>Busca na Compatibilidade:</b> digite o nome do jogo ou programa; ela aceita erro de digitação e mostra os detalhes ali mesmo.</li>
+<li><b>Uma Steam só:</b> os jogos de Windows abrem pela Steam do Mac, sem um segundo ícone no Dock. A extensão não some mais depois que a Steam se atualiza na primeira abertura.</li>
+<li><b>Windows pronto em segundo plano:</b> volta sozinho se parar, se prepara mais rápido depois que um programa fecha e confere o motor bem mais depressa quando o WinApps abre.</li>
+<li><b>Power BI instala,</b> e o Windows não fica mais preso em modo Windows XP quando um componente falha ao baixar.</li>
+<li><b>Paint.NET e outros programas de desenho:</b> programas que abriam com a área de desenho vazia voltam a mostrar a imagem. A barra de menus mostra o nome do programa, no lugar de “Mach9”.</li>
+<li><b>Programas .NET:</b> Power BI e outros programas de 64 bits não ficam mais presos gastando processador, por exemplo ao fechar.</li>
+<li><b>God of War mais estável:</b> a GPU gasta cerca de um terço a menos por quadro. Num MacBook Air M5 quente, no Baixo e com FSR em Desempenho, foi de 28–34 para 34–35 quadros por segundo com o personagem parado; correndo, fica em torno de 33.</li>
+<li><b>Geração de quadros no God of War:</b> uma opção nova em Desempenho cria um quadro entre cada dois do jogo, e o movimento na tela fica mais fluido. Vem desligada, e os controles continuam no ritmo do próprio jogo.</li>
+<li><b>Dicas em cada jogo:</b> ao abrir o painel de um jogo ou programa, as dicas mostram o que ajustar nele para render mais, e as que valem para qualquer jogo ficam logo abaixo.</li>
+<li><b>Partidas salvas na nuvem da Steam:</b> jogos que guardam a partida em AppData, como Little Nightmares II, agora encontram as da nuvem. Se houver uma diferente neste Mac, o WinApps pergunta qual usar e guarda a outra. A pergunta é só sobre o jogo que está abrindo.</li>
+<li><b>Menos espaço em disco:</b> o motor instalado divide os arquivos com o app, e o motor experimental saiu.</li>
+<li>Jogo da Steam que fecha antes de abrir não deixa mais o aviso "Abrindo…" parado na tela: o WinApps avisa em seguida que ele fechou.</li>
+<li><b>Little Nightmares Enhanced Edition abre:</b> a tela ficava preta. No chip da Apple, agora ele abre em DirectX 11 sozinho, bem mais rápido, sem ray tracing. A correção pode ajudar outros jogos que fechavam em DirectX 11.</li>
+<li>Quando o próprio jogo mostra um aviso ao abrir, o WinApps não mostra mais um segundo aviso dizendo que ele fechou.</li>
+<li>O atalho de um jogo desinstalado pela Steam agora sai sozinho da pasta Aplicativos.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/winapps-v2.4.40/WinApps-2.4.40.dmg" length="532117481" type="application/octet-stream" sparkle:edSignature="6EPCAkI71jd5H0xIDuJ3U8gURt093TJp0/Toqq6viuNPovHms0KHBho+/EV7WRHNwx5oOlqZ+hERzw+1hjZaCw=="/>
+    </item>
+    <item>
       <title>WinApps 2.4.38</title>
       <pubDate>Tue, 29 Dec 2026 19:00:33 +0000</pubDate>
       <sparkle:version>278</sparkle:version>
