@@ -6,6 +6,23 @@
     <description>Atualizações do Sirena</description>
     <language>pt-BR</language>
     <item>
+      <title>Sirena 0.10.2</title>
+      <pubDate>Sat, 02 Jan 2027 14:14:34 +0000</pubDate>
+      <sparkle:version>135</sparkle:version>
+      <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Sirena 0.10.2</h2>
+<h3>Gravação de tela com som</h3>
+<ul>
+  <li>As gravações agora levam o som do Mac (jogos, vídeos, apps) por padrão.</li>
+  <li>Na barra da captura, ao lado do botão de gravar, dá para ligar ou desligar o <b>som do Mac</b> e o <b>microfone</b> (o microfone vem desligado).</li>
+  <li>Vídeos mais leves: gravados em HEVC, cerca de 25% menores com a mesma nitidez.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matthfaria96/witchmymac-release/releases/download/sirena-v0.10.2/Sirena-0.10.2.dmg" length="34045433" type="application/octet-stream" sparkle:edSignature="a3AaaOzceiv4JVJoSfjDeAnBCCCA/O2xV4D7uUik9lhSCODiNGQ70BK8xqH5O2Ks1cSuqgl2aB6/ef8zqCB3BA=="/>
+    </item>
+    <item>
       <title>Sirena 0.10.1</title>
       <pubDate>Mon, 07 Dec 2026 06:20:12 +0000</pubDate>
       <sparkle:version>134</sparkle:version>
